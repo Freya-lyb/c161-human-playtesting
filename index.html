@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>C161 · 游戏试玩</title><link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<main>
+  <header><p class="eyebrow">UCLA STATS C161</p><h1>Game Playtesting · 游戏试玩</h1><p>四款小游戏，每款体验两个版本。请独立试玩，体验后再评分。</p></header>
+  <p id="preview-note" class="notice" hidden>Preview：只在内存中演示，不保存、不导出、不计入 Human Results。</p>
+  <p id="error" role="alert" hidden></p>
+  <section id="login-panel" class="card">
+    <h2>Before you start / 开始前</h2>
+    <p>Desktop + keyboard recommended. Use the same browser/device and one tab. 推荐使用电脑和键盘；手机使用游戏自带触控。请在同一设备、同一浏览器、一个标签页完成，不要用无痕模式，也不要添加到主屏幕 / 安装 PWA。</p>
+    <p><strong>Results stay in this browser; they are NOT uploaded. 评分只保存在你的浏览器，不会自动上传。</strong>完成后请下载 CSV，私下发给组织者。不要在理由中写姓名、邮箱或联系方式。</p>
+    <form id="login-form">
+      <label>Your assigned Participant ID <input id="participant" name="participant" placeholder="P01" pattern="[Pp]0[1-6]" maxlength="3" required autocomplete="off"></label>
+      <label>Device / 设备 <select id="device" required><option value="">Select / 请选择</option><option value="desktop">Computer / 电脑</option><option value="tablet">Tablet / 平板</option><option value="phone">Phone / 手机</option></select></label>
+      <label>Controls / 操作方式 <select id="control" required><option value="">Select / 请选择</option><option value="keyboard_mouse">Keyboard / mouse</option><option value="touch">Touch / 触控</option></select></label>
+      <label class="check"><input id="eligible" type="checkbox" required> Before my first study session, I had not played these versions. Participation is voluntary; I can stop at any time. Returning participants may continue with the same ID. 我在首次参加本研究前未玩过这些版本，自愿参与，可随时停止。</label>
+      <button type="submit">Continue / 进入试玩</button>
+    </form>
+  </section>
+  <section id="study-panel" hidden>
+    <div class="bar"><p id="progress"></p><button id="export" type="button" class="secondary">Download Results (.csv)</button></div>
+    <p class="muted">Not uploaded. Download your file and send it privately to the person who invited you. 不会自动提交，请下载后私下发回。</p>
+    <ol id="schedule" class="schedule"></ol>
+    <section id="ready" class="card"><h2 id="next-title"></h2><p id="instructions"></p><p>Follow the game’s own instructions. Do not change themes, board size or levels, use Watch AI/help/undo/restart, or discuss ratings. 请按游戏内说明操作，不改设置或使用解题功能，不与别人讨论评分。</p><button id="start" type="button">Start this version / 开始</button></section>
+    <section id="playing" hidden>
+      <div class="bar"><strong id="playing-title"></strong><span id="timer" aria-live="off"></span><button id="finish" type="button" disabled>Finish & rate / 结束并评分</button><button id="report-problem" type="button" class="secondary">Report a problem / 无法操作</button></div>
+      <p class="muted">Click inside the game to focus it. You may stop early and report the reason honestly. 先点游戏区域再操作；可以提前停止并如实记录。</p>
+      <div id="game-host"></div>
+    </section>
+    <section id="rating-panel" class="card" hidden>
+      <h2>Rate your experience / 记录体验</h2><p id="stop-summary"></p><p>1 = very poor, 5 = mixed, 10 = very strong. Give your own honest experience; there is no correct answer. 请按实际体验评分。</p>
+      <form id="rating-form">
+        <label>Engagement · 有趣 / 投入程度 <select name="engagement" required></select></label><label>Brief reason / 简短理由 <textarea name="engagement_reason" maxlength="1000" required></textarea></label>
+        <label>Functionality · 功能、可用性 <select name="functionality" required></select></label><label>Pros / cons · 优点 / 问题 <textarea name="functionality_reason" maxlength="1000" required></textarea></label>
+        <label>Willingness to Continue · 继续玩的意愿 <select name="willingness_to_continue" required></select></label><label>Brief reason / 简短理由 <textarea name="willingness_to_continue_reason" maxlength="1000" required></textarea></label>
+        <label>Why did you stop? / 停止原因 <select name="stop_reason" required><option value="">Select / 请选择</option><option value="goal_completed">Completed the assigned goal / 完成目标</option><option value="out_of_moves">Out of Moves</option><option value="game_over">Game over / 游戏结束</option><option value="action_cap">Action limit / 操作上限</option><option value="time_cap">Time limit / 时间上限</option><option value="participant_stopped">I chose to stop early / 提前停止</option><option value="technical_issue">Technical problem / 技术问题</option></select></label>
+        <label class="check"><input name="protocol_deviation" type="checkbox"> I restarted, changed settings/level, left the page or otherwise deviated from the instructions. 我有偏离说明的情况。</label>
+        <label class="check"><input name="played_confirmation" type="checkbox" required> I actually interacted with this version and report my experience honestly. Input counts alone cannot prove full participation. 我已实际试玩；计数不能证明完整参与。</label>
+        <label>Optional notes / 补充说明<textarea name="notes" maxlength="1000"></textarea></label>
+        <button type="submit">Save & continue / 保存并继续</button>
+      </form>
+    </section>
+    <section id="complete" class="card" hidden><h2>Eight versions saved — one final step / 最后一步</h2><p><strong>Download the CSV and send it to the person who invited you to finish. 下载 CSV 并发给邀请你的人，才算完成。</strong>An automatic download is attempted; use the button below if needed. 文件会尝试自动下载；若未出现，请点击下方按钮。You do not need to open or edit it—just send the file privately by WeChat/email. 不需要打开或编辑文件。</p><button id="download-complete" type="button">Download Results (.csv)</button><p>You can download again after returning with the same ID, browser and device. Results are not received until you send the file. 可以返回重复下载；发回前组织者看不到评分。</p></section>
+  </section>
+  <footer><p>不收集姓名或邮箱，不自动上传 Ratings。GitHub Pages 自身可能保留访问日志。</p><a href="CREDITS.html" target="_blank" rel="noopener">Source Code 与 License</a></footer>
+</main>
+<script type="module" src="portal.js"></script>
+</body></html>
