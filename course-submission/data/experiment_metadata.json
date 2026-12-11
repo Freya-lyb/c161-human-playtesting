@@ -1,0 +1,758 @@
+{
+  "schema_version": 1,
+  "study": "STATS C161 AI Agents as Playtesters",
+  "human_version_mapping": {
+    "gem-match": {
+      "B": "modified",
+      "A": "original"
+    },
+    "sokoban": {
+      "A": "modified",
+      "B": "original"
+    },
+    "2048": {
+      "B": "modified",
+      "A": "original"
+    },
+    "water-sort": {
+      "B": "modified",
+      "A": "original"
+    }
+  },
+  "ai_version_mapping": {
+    "V5F44F7": {
+      "game": "gem-match",
+      "version": "original"
+    },
+    "VA2EC5B": {
+      "game": "gem-match",
+      "version": "modified"
+    },
+    "VC6689F": {
+      "game": "sokoban",
+      "version": "modified"
+    },
+    "VD297C4": {
+      "game": "sokoban",
+      "version": "original"
+    },
+    "V1DEE68": {
+      "game": "water-sort",
+      "version": "modified"
+    },
+    "VE578BD": {
+      "game": "water-sort",
+      "version": "original"
+    },
+    "VBCEB80": {
+      "game": "2048",
+      "version": "original"
+    },
+    "VC7A4B7": {
+      "game": "2048",
+      "version": "modified"
+    },
+    "V53CD5D": {
+      "game": "gem-match",
+      "version": "original"
+    },
+    "VFF39B3": {
+      "game": "gem-match",
+      "version": "modified"
+    },
+    "V062EB6": {
+      "game": "sokoban",
+      "version": "original"
+    },
+    "VF8C7C9": {
+      "game": "sokoban",
+      "version": "modified"
+    },
+    "VBE2A1A": {
+      "game": "gem-match",
+      "version": "original"
+    },
+    "V61B897": {
+      "game": "gem-match",
+      "version": "modified"
+    },
+    "VA4AA4E": {
+      "game": "gem-match",
+      "version": "modified"
+    },
+    "V4A5CDA": {
+      "game": "gem-match",
+      "version": "original"
+    },
+    "V0E6C3B": {
+      "game": "gem-match",
+      "version": "modified"
+    },
+    "VCC6FF8": {
+      "game": "gem-match",
+      "version": "original"
+    },
+    "V428F1F": {
+      "game": "water-sort",
+      "version": "original"
+    },
+    "VDD0621": {
+      "game": "water-sort",
+      "version": "modified"
+    },
+    "VD5375A": {
+      "game": "2048",
+      "version": "original"
+    },
+    "VBF7594": {
+      "game": "2048",
+      "version": "modified"
+    },
+    "V3B6E73": {
+      "game": "sokoban",
+      "version": "original"
+    },
+    "V4DA062": {
+      "game": "sokoban",
+      "version": "modified"
+    },
+    "VCDBB66": {
+      "game": "sokoban",
+      "version": "modified"
+    },
+    "V44F57D": {
+      "game": "sokoban",
+      "version": "original"
+    },
+    "VC61641": {
+      "game": "water-sort",
+      "version": "modified"
+    },
+    "V5B4C36": {
+      "game": "water-sort",
+      "version": "original"
+    },
+    "VF106F3": {
+      "game": "2048",
+      "version": "modified"
+    },
+    "VFECD42": {
+      "game": "2048",
+      "version": "original"
+    },
+    "VD226C5": {
+      "game": "water-sort",
+      "version": "modified"
+    },
+    "V5EC76A": {
+      "game": "water-sort",
+      "version": "original"
+    },
+    "VB96601": {
+      "game": "2048",
+      "version": "modified"
+    },
+    "V205E3C": {
+      "game": "2048",
+      "version": "original"
+    },
+    "V982AAC": {
+      "game": "water-sort",
+      "version": "original"
+    },
+    "V9C41B9": {
+      "game": "water-sort",
+      "version": "modified"
+    },
+    "V4ABC2D": {
+      "game": "2048",
+      "version": "modified"
+    },
+    "V390F7F": {
+      "game": "2048",
+      "version": "original"
+    },
+    "VC5FF44": {
+      "game": "sokoban",
+      "version": "original"
+    },
+    "V8A4D35": {
+      "game": "sokoban",
+      "version": "modified"
+    }
+  },
+  "human_assignment_seed": "C161-human-v1-46b2e648e937d8c3223a0397",
+  "human_assignment_hash": "3b426fe0b95944736a0236c698ab9e83f26e611dd5da7ef8bf879601f18f345b",
+  "human_assignment_rows": [
+    {
+      "participant_id": "P01",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P01",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P01",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "sokoban-A"
+    },
+    {
+      "participant_id": "P01",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P01",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P01",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P01",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P01",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P02",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P02",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P02",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P02",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P02",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P02",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P02",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P02",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "sokoban-A"
+    },
+    {
+      "participant_id": "P03",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P03",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P03",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P03",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P03",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P03",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "sokoban-A"
+    },
+    {
+      "participant_id": "P03",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P03",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P04",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "sokoban-A"
+    },
+    {
+      "participant_id": "P04",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P04",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P04",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P04",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P04",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P04",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P04",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P05",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P05",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P05",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P05",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P05",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P05",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P05",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "sokoban-A"
+    },
+    {
+      "participant_id": "P05",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P06",
+      "game": "gem-match",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 1,
+      "version_order": 1,
+      "global_order": 1,
+      "condition_id": "gem-match-A"
+    },
+    {
+      "participant_id": "P06",
+      "game": "gem-match",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 1,
+      "version_order": 2,
+      "global_order": 2,
+      "condition_id": "gem-match-B"
+    },
+    {
+      "participant_id": "P06",
+      "game": "water-sort",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 1,
+      "global_order": 3,
+      "condition_id": "water-sort-B"
+    },
+    {
+      "participant_id": "P06",
+      "game": "water-sort",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "modified",
+      "game_order": 2,
+      "version_order": 2,
+      "global_order": 4,
+      "condition_id": "water-sort-A"
+    },
+    {
+      "participant_id": "P06",
+      "game": "2048",
+      "version": "original",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 1,
+      "global_order": 5,
+      "condition_id": "2048-A"
+    },
+    {
+      "participant_id": "P06",
+      "game": "2048",
+      "version": "modified",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 3,
+      "version_order": 2,
+      "global_order": 6,
+      "condition_id": "2048-B"
+    },
+    {
+      "participant_id": "P06",
+      "game": "sokoban",
+      "version": "original",
+      "version_code": "B",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 1,
+      "global_order": 7,
+      "condition_id": "sokoban-B"
+    },
+    {
+      "participant_id": "P06",
+      "game": "sokoban",
+      "version": "modified",
+      "version_code": "A",
+      "first_version": "original",
+      "game_order": 4,
+      "version_order": 2,
+      "global_order": 8,
+      "condition_id": "sokoban-A"
+    }
+  ],
+  "ai_model": "gpt-6.1-sol",
+  "provider": "OpenAI",
+  "reasoning_effort": "medium",
+  "ai_actual_budgets": {
+    "water-sort": {
+      "action_unit": "pour_attempt",
+      "max_actions": 40,
+      "max_active_seconds": 600,
+      "max_completed_levels": 2,
+      "initial_condition": "fresh profile; default level 1",
+      "stop": "first action/time cap or second completed level"
+    },
+    "gem-match": {
+      "action_unit": "adjacent_swap_attempt",
+      "max_actions": 120,
+      "max_active_seconds": 900,
+      "initial_condition": "fresh profile; New Board once",
+      "stop": "natural visible Out of moves, or safety cap; do not restart",
+      "full_treatment_exposure_requires": "natural move-exhaustion observed with initial/remaining moves and successful swaps logged",
+      "safety_cap_without_exhaustion": "partial exposure; preserve evidence and limitations; do not secretly extend"
+    },
+    "2048": {
+      "action_unit": "direction_input_attempt",
+      "max_actions": 60,
+      "max_active_seconds": 600,
+      "onboarding_seconds_within_active_budget": 60,
+      "initial_condition": "fresh profile; default 4x4; no Watch AI or solver",
+      "stop": "first action/time cap or visible terminal state; no reset"
+    },
+    "sokoban": {
+      "action_unit": "direction_input_attempt",
+      "max_actions": 80,
+      "max_active_seconds": 600,
+      "initial_condition": "LearningSokoban collection, level 1 for every trial and both versions; default theme; fresh profile",
+      "stop": "first action/time cap or level completion; no opportunistic map switching",
+      "coverage_limitation": "Repeated same easy map limits generalization; do not change map mid-batch."
+    }
+  },
+  "human_budget_note": "Same nominal tasks and caps; humans could stop early. Input-count methods and actual exposure differ.",
+  "session_independence": "Fresh API conversation/context and verified-empty Browser Context per attempt. Client-generated LLM IDs are not provider-internal session IDs.",
+  "water_sort_exposure_limitation": "Source and destination were dispatched as a pair, with no intervening selected-state screenshot.",
+  "rating_scale": "Three subjective 1\u201310 ratings. Total is their sum out of 30."
+}

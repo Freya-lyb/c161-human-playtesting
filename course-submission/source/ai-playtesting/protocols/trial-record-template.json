@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0",
+  "dataset": "pilot",
+  "purpose": "control_isolation",
+  "game_id": null,
+  "neutral_version_id": null,
+  "trial_id": null,
+  "attempt_index": 1,
+  "protocol_id": null,
+  "protocol_sha256": null,
+  "status": "not_started",
+  "counts_toward_formal_40": false,
+  "model": {
+    "actual_id": null,
+    "provider": null,
+    "model_vendor": null,
+    "reasoning_effort": null,
+    "immutable_snapshot": null,
+    "source": null,
+    "unknown_fields": []
+  },
+  "session": {
+    "agent_task_locator": null,
+    "agent_thread_id": null,
+    "root_session_id": null,
+    "api_session_id": null,
+    "history_inheritance": "none",
+    "metadata_source": null
+  },
+  "timestamps": {
+    "setup_start_utc": null,
+    "setup_end_utc": null,
+    "gameplay_start_utc": null,
+    "gameplay_end_utc": null,
+    "cleanup_end_utc": null,
+    "source": null
+  },
+  "browser": {
+    "profile_name": null,
+    "profile_path": null,
+    "context_id": null,
+    "browser_version": null,
+    "signed_out_creation": false,
+    "isolation_status": "not_verified",
+    "storage_baseline": {
+      "verified_before_game": false,
+      "total_site_bytes": null,
+      "site_entries_empty": null,
+      "cookies": "unknown",
+      "local_storage": "unknown",
+      "session_storage": "unknown",
+      "indexed_db": "unknown",
+      "game_progress": "unknown",
+      "verification_method": null,
+      "per_api_readback": false
+    },
+    "profile_reused": null,
+    "cleanup_window_closed": null,
+    "profile_retained": null
+  },
+  "budget": {
+    "unit": null,
+    "max_actions": null,
+    "max_active_seconds": null,
+    "natural_stop_rule": null
+  },
+  "exposure": {
+    "actual_action_count": null,
+    "verified_effect_count": null,
+    "natural_terminal_observed": false,
+    "full_treatment_exposure": "unknown",
+    "effect_unit": null,
+    "reported_counters": {}
+  },
+  "events": [],
+  "screenshot_references": [],
+  "raw_report_path": null,
+  "prompt_path": null,
+  "prompt_sha256": null,
+  "ratings": {
+    "status": "not_collected_control_pilot",
+    "engagement": {
+      "score": null,
+      "reason": null,
+      "evidence_ids": []
+    },
+    "functionality": {
+      "score": null,
+      "reason": null,
+      "evidence_ids": []
+    },
+    "willingness_to_continue": {
+      "score": null,
+      "reason": null,
+      "evidence_ids": []
+    }
+  },
+  "errors": [],
+  "retries": [],
+  "failure_reason": null,
+  "limitations": [],
+  "api_usage": {
+    "status": "unknown",
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "cost_usd": null,
+    "cost_basis": null
+  },
+  "raw_report_sha256": null
+}

@@ -1,0 +1,25 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+*.log
+source/games/**/.github/workflows/
+
+# Restored raw inputs are already preserved losslessly in source/assets/.
+source/games/sokoban/*/puzzles/xsb/*.xsb
+!source/games/sokoban/*/puzzles/xsb/LearningSokoban.xsb
+!source/games/sokoban/*/puzzles/xsb/Novoban.xsb
+
+# Runtime evidence and returned surveys remain private local outputs.
+source/data/ai/*
+!source/data/ai/pilot/
+source/data/ai/pilot/*
+!source/data/ai/pilot/phase3a/
+source/data/ai/pilot/phase3a/*
+!source/data/ai/pilot/phase3a/game-file-hashes.json
+source/data/human/
+source/human-testing/site/
+source/human-testing/release-manifest.private.json

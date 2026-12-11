@@ -1,0 +1,61 @@
+{
+  "protocol_version": "2.0",
+  "approval_status": "user_authorized_staged_2_8_40_teacher_api",
+  "execution_status": "not_started",
+  "counted_formal_trials": 0,
+  "model_target": "gpt-6.1-sol",
+  "provider_target": "OpenAI",
+  "reasoning_effort": "medium",
+  "same_stopping_rule_for_both_versions": true,
+  "setup_time_separate": true,
+  "active_includes_decision_and_tool_latency": true,
+  "budgets": {
+    "water-sort": {
+      "action_unit": "pour_attempt",
+      "max_actions": 40,
+      "max_active_seconds": 600,
+      "max_completed_levels": 2,
+      "initial_condition": "fresh profile; default level 1",
+      "stop": "first action/time cap or second completed level"
+    },
+    "gem-match": {
+      "action_unit": "adjacent_swap_attempt",
+      "max_actions": 120,
+      "max_active_seconds": 900,
+      "initial_condition": "fresh profile; New Board once",
+      "stop": "natural visible Out of moves, or safety cap; do not restart",
+      "full_treatment_exposure_requires": "natural move-exhaustion observed with initial/remaining moves and successful swaps logged",
+      "safety_cap_without_exhaustion": "partial exposure; preserve evidence and limitations; do not secretly extend"
+    },
+    "2048": {
+      "action_unit": "direction_input_attempt",
+      "max_actions": 60,
+      "max_active_seconds": 600,
+      "onboarding_seconds_within_active_budget": 60,
+      "initial_condition": "fresh profile; default 4x4; no Watch AI or solver",
+      "stop": "first action/time cap or visible terminal state; no reset"
+    },
+    "sokoban": {
+      "action_unit": "direction_input_attempt",
+      "max_actions": 80,
+      "max_active_seconds": 600,
+      "initial_condition": "LearningSokoban collection, level 1 for every trial and both versions; default theme; fresh profile",
+      "stop": "first action/time cap or level completion; no opportunistic map switching",
+      "coverage_limitation": "Repeated same easy map limits generalization; do not change map mid-batch."
+    }
+  },
+  "failure_policy": {
+    "max_tool_failure_retry_per_slot": 1,
+    "retry_requires_new_agent_thread_and_profile": true,
+    "retain_all_attempts": true,
+    "rerun_based_on_rating_allowed": false,
+    "unknown_data_imputation_allowed": false
+  },
+  "local_spending_safeguard": {
+    "pause_review_threshold_usd": 100,
+    "not_teacher_authorized_dollar_allocation": true,
+    "teacher_authorized_usd_required": false,
+    "honor_explicit_provider_constraints": true
+  },
+  "snapshot_note": "Pre-execution planning snapshot. Zero/not_started fields describe preparation, not final outcomes. The completed formal dataset contains 40 valid trials and one unscored failed attempt; see course-submission/data/. Runtime budget and schedule values are retained unchanged."
+}

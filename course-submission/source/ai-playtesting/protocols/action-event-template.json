@@ -1,0 +1,19 @@
+{
+  "event_id": null,
+  "utc": null,
+  "timestamp_precision_or_source": null,
+  "phase": "setup_or_gameplay",
+  "kind": "input_or_observation_or_error",
+  "tool": null,
+  "tool_input": null,
+  "actual_input": null,
+  "target_basis": "visible screenshot or accessibility element",
+  "observed_response": null,
+  "swap_attempt_index": null,
+  "effective_swap": null,
+  "visible_score": null,
+  "visible_remaining_moves": null,
+  "native_tool_output_locator": null,
+  "evidence_file": null,
+  "error": null
+}

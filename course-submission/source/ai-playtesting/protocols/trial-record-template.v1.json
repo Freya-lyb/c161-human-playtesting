@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "dataset": "pilot_or_formal",
+  "game_id": null,
+  "neutral_version_id": null,
+  "trial_id": null,
+  "protocol_id": null,
+  "status": "not_started",
+  "provider": null,
+  "model_id": null,
+  "model_id_source": "Record only runtime-exposed values; never guess",
+  "model_snapshot": null,
+  "agent_session_id": null,
+  "api_session_id": null,
+  "session_locator_kind": "Distinguish agent task locator from API session ID",
+  "history_inheritance": "none_required",
+  "prompt_artifact": null,
+  "prompt_sha256": null,
+  "setup_start_utc": null,
+  "gameplay_start_utc": null,
+  "gameplay_end_utc": null,
+  "setup_end_utc": null,
+  "budget": {
+    "attempted_swaps_max": null,
+    "active_seconds_max": null,
+    "unit": null
+  },
+  "actual_counts": {
+    "gem_clicks": null,
+    "attempted_swaps": null,
+    "effective_swaps": null,
+    "other_setup_actions": null
+  },
+  "initial_observed_state": null,
+  "last_observed_state": null,
+  "actions_jsonl": null,
+  "raw_evaluator_report": null,
+  "native_tool_trace_locator": null,
+  "evidence_files": [],
+  "ratings": {
+    "engagement": { "score": null, "justification": null, "evidence_ids": [] },
+    "functionality": { "score": null, "justification": null, "evidence_ids": [] },
+    "willingness_to_continue": { "score": null, "justification": null, "evidence_ids": [] }
+  },
+  "usage": { "input_tokens": null, "output_tokens": null, "reasoning_tokens": null, "actual_api_cost_usd": null },
+  "errors": [],
+  "limitations": [],
+  "counts_toward_formal_40": false
+}

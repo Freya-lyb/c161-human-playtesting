@@ -1,0 +1,8 @@
+{
+  "seed": 16120261208,
+  "algorithm": "Python random.Random; shuffled blocks; 3/2 and 2/3 first-version balance across four games",
+  "planned_trials": 40,
+  "actual_trials_started": 0,
+  "controller_only": true,
+  "snapshot_note": "Pre-execution planning snapshot. Zero/not_started fields describe preparation, not final outcomes. The completed formal dataset contains 40 valid trials and one unscored failed attempt; see course-submission/data/. Runtime budget and schedule values are retained unchanged."
+}

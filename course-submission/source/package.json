@@ -1,0 +1,20 @@
+{
+  "name": "c161-bonus-playtesters",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local static development for the four instructor-provided games",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs all",
+    "water-sort": "node scripts/serve.mjs water-sort",
+    "gem-match": "node scripts/serve.mjs gem-match",
+    "2048": "node scripts/serve.mjs 2048",
+    "sokoban": "node scripts/serve.mjs sokoban",
+    "human:build": "python3 human-testing/build.py",
+    "human:preview": "python3 human-testing/build.py && node human-testing/serve.mjs",
+    "human:test": "node --test human-testing/core.test.mjs"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.0",
+  "event_id": null,
+  "phase": "setup_or_gameplay_or_cleanup",
+  "before_utc": null,
+  "after_utc": null,
+  "timestamp_source": "actual runtime clock; leave missing timestamps null",
+  "tool": null,
+  "actual_input": null,
+  "target_basis": null,
+  "observed_feedback": null,
+  "visible_state_before": null,
+  "visible_state_after": null,
+  "effective_action_observed": null,
+  "screenshot_references": [],
+  "error": null,
+  "retry_of_event_id": null
+}

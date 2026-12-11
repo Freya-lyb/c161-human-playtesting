@@ -1,0 +1,2 @@
+# Statistical calculations use the Python standard library; only plotting needs this.
+matplotlib>=3.7,<4

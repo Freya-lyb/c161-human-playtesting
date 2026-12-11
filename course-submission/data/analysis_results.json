@@ -1,0 +1,621 @@
+{
+  "method": {
+    "total_score": "Sum of three 1\u201310 ratings; range 3\u201330. Descriptive composite, not a validated scale.",
+    "sample_sd": "statistics.stdev, n\u22121 denominator",
+    "human_comparison": "Within-participant modified minus original; n=6 matched pairs per game.",
+    "ai_comparison": "Difference of independent condition means; n=5 per version, no artificial AI pairing.",
+    "inference": "Descriptive only; no hypothesis tests or statistical-significance claims.",
+    "figure": "Means only, no error bars; sample SDs and paired differences are provided separately."
+  },
+  "counts": {
+    "human_records": 48,
+    "human_ratings": 144,
+    "ai_records": 40,
+    "ai_ratings": 120
+  },
+  "groups": [
+    {
+      "evaluator": "Human",
+      "game": "water-sort",
+      "version": "original",
+      "n": 6,
+      "engagement_mean": 7.5,
+      "functionality_mean": 7.166666666666667,
+      "willingness_to_continue_mean": 7.666666666666667,
+      "total_score_mean": 22.333333333333332,
+      "total_score_sample_sd": 7.474400756359446
+    },
+    {
+      "evaluator": "Human",
+      "game": "water-sort",
+      "version": "modified",
+      "n": 6,
+      "engagement_mean": 7.333333333333333,
+      "functionality_mean": 7.5,
+      "willingness_to_continue_mean": 7.666666666666667,
+      "total_score_mean": 22.5,
+      "total_score_sample_sd": 6.188699378706321
+    },
+    {
+      "evaluator": "Human",
+      "game": "gem-match",
+      "version": "original",
+      "n": 6,
+      "engagement_mean": 3.1666666666666665,
+      "functionality_mean": 4.833333333333333,
+      "willingness_to_continue_mean": 3,
+      "total_score_mean": 11,
+      "total_score_sample_sd": 6.292853089020909
+    },
+    {
+      "evaluator": "Human",
+      "game": "gem-match",
+      "version": "modified",
+      "n": 6,
+      "engagement_mean": 4.5,
+      "functionality_mean": 4.833333333333333,
+      "willingness_to_continue_mean": 2.6666666666666665,
+      "total_score_mean": 12,
+      "total_score_sample_sd": 6.0332412515993425
+    },
+    {
+      "evaluator": "Human",
+      "game": "2048",
+      "version": "original",
+      "n": 6,
+      "engagement_mean": 5.333333333333333,
+      "functionality_mean": 4.666666666666667,
+      "willingness_to_continue_mean": 6.166666666666667,
+      "total_score_mean": 16.166666666666668,
+      "total_score_sample_sd": 3.600925806881706
+    },
+    {
+      "evaluator": "Human",
+      "game": "2048",
+      "version": "modified",
+      "n": 6,
+      "engagement_mean": 5,
+      "functionality_mean": 5.166666666666667,
+      "willingness_to_continue_mean": 6.333333333333333,
+      "total_score_mean": 16.5,
+      "total_score_sample_sd": 4.08656334834051
+    },
+    {
+      "evaluator": "Human",
+      "game": "sokoban",
+      "version": "original",
+      "n": 6,
+      "engagement_mean": 3.5,
+      "functionality_mean": 4.5,
+      "willingness_to_continue_mean": 4,
+      "total_score_mean": 12,
+      "total_score_sample_sd": 5.366563145999495
+    },
+    {
+      "evaluator": "Human",
+      "game": "sokoban",
+      "version": "modified",
+      "n": 6,
+      "engagement_mean": 3.5,
+      "functionality_mean": 4.5,
+      "willingness_to_continue_mean": 4,
+      "total_score_mean": 12,
+      "total_score_sample_sd": 6.387487769068525
+    },
+    {
+      "evaluator": "AI",
+      "game": "water-sort",
+      "version": "original",
+      "n": 5,
+      "engagement_mean": 6.8,
+      "functionality_mean": 9,
+      "willingness_to_continue_mean": 7,
+      "total_score_mean": 22.8,
+      "total_score_sample_sd": 0.4472135954999579
+    },
+    {
+      "evaluator": "AI",
+      "game": "water-sort",
+      "version": "modified",
+      "n": 5,
+      "engagement_mean": 6.6,
+      "functionality_mean": 8.8,
+      "willingness_to_continue_mean": 7,
+      "total_score_mean": 22.4,
+      "total_score_sample_sd": 0.5477225575051661
+    },
+    {
+      "evaluator": "AI",
+      "game": "gem-match",
+      "version": "original",
+      "n": 5,
+      "engagement_mean": 7.2,
+      "functionality_mean": 8.4,
+      "willingness_to_continue_mean": 6.8,
+      "total_score_mean": 22.4,
+      "total_score_sample_sd": 1.140175425099138
+    },
+    {
+      "evaluator": "AI",
+      "game": "gem-match",
+      "version": "modified",
+      "n": 5,
+      "engagement_mean": 7,
+      "functionality_mean": 8.4,
+      "willingness_to_continue_mean": 6.4,
+      "total_score_mean": 21.8,
+      "total_score_sample_sd": 0.8366600265340756
+    },
+    {
+      "evaluator": "AI",
+      "game": "2048",
+      "version": "original",
+      "n": 5,
+      "engagement_mean": 8,
+      "functionality_mean": 8,
+      "willingness_to_continue_mean": 8,
+      "total_score_mean": 24,
+      "total_score_sample_sd": 0.0
+    },
+    {
+      "evaluator": "AI",
+      "game": "2048",
+      "version": "modified",
+      "n": 5,
+      "engagement_mean": 8,
+      "functionality_mean": 8,
+      "willingness_to_continue_mean": 8,
+      "total_score_mean": 24,
+      "total_score_sample_sd": 0.0
+    },
+    {
+      "evaluator": "AI",
+      "game": "sokoban",
+      "version": "original",
+      "n": 5,
+      "engagement_mean": 4.4,
+      "functionality_mean": 8.4,
+      "willingness_to_continue_mean": 5.6,
+      "total_score_mean": 18.4,
+      "total_score_sample_sd": 1.3416407864998738
+    },
+    {
+      "evaluator": "AI",
+      "game": "sokoban",
+      "version": "modified",
+      "n": 5,
+      "engagement_mean": 4.2,
+      "functionality_mean": 8,
+      "willingness_to_continue_mean": 5.6,
+      "total_score_mean": 17.8,
+      "total_score_sample_sd": 0.8366600265340756
+    }
+  ],
+  "differences": [
+    {
+      "game": "water-sort",
+      "metric": "engagement",
+      "human_difference": -0.16666666666666696,
+      "ai_difference": -0.20000000000000018,
+      "human_direction": "decrease",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": true
+    },
+    {
+      "game": "water-sort",
+      "metric": "functionality",
+      "human_difference": 0.33333333333333304,
+      "ai_difference": -0.1999999999999993,
+      "human_direction": "increase",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "water-sort",
+      "metric": "willingness_to_continue",
+      "human_difference": 0.0,
+      "ai_difference": 0,
+      "human_direction": "no_change",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": true
+    },
+    {
+      "game": "water-sort",
+      "metric": "total_score",
+      "human_difference": 0.16666666666666785,
+      "ai_difference": -0.40000000000000213,
+      "human_direction": "increase",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false,
+      "human_paired_sample_sd": 1.7224014243685084,
+      "human_pair_counts": {
+        "increase": 2,
+        "no_change": 2,
+        "decrease": 2
+      }
+    },
+    {
+      "game": "gem-match",
+      "metric": "engagement",
+      "human_difference": 1.3333333333333335,
+      "ai_difference": -0.20000000000000018,
+      "human_direction": "increase",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "gem-match",
+      "metric": "functionality",
+      "human_difference": 0.0,
+      "ai_difference": 0.0,
+      "human_direction": "no_change",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": true
+    },
+    {
+      "game": "gem-match",
+      "metric": "willingness_to_continue",
+      "human_difference": -0.3333333333333335,
+      "ai_difference": -0.39999999999999947,
+      "human_direction": "decrease",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": true
+    },
+    {
+      "game": "gem-match",
+      "metric": "total_score",
+      "human_difference": 1,
+      "ai_difference": -0.5999999999999979,
+      "human_direction": "increase",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false,
+      "human_paired_sample_sd": 2.6832815729997477,
+      "human_pair_counts": {
+        "decrease": 2,
+        "no_change": 2,
+        "increase": 2
+      }
+    },
+    {
+      "game": "2048",
+      "metric": "engagement",
+      "human_difference": -0.33333333333333304,
+      "ai_difference": 0,
+      "human_direction": "decrease",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "2048",
+      "metric": "functionality",
+      "human_difference": 0.5,
+      "ai_difference": 0,
+      "human_direction": "increase",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "2048",
+      "metric": "willingness_to_continue",
+      "human_difference": 0.16666666666666607,
+      "ai_difference": 0,
+      "human_direction": "increase",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "2048",
+      "metric": "total_score",
+      "human_difference": 0.33333333333333215,
+      "ai_difference": 0,
+      "human_direction": "increase",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": false,
+      "human_paired_sample_sd": 1.3662601021279464,
+      "human_pair_counts": {
+        "no_change": 2,
+        "decrease": 2,
+        "increase": 2
+      }
+    },
+    {
+      "game": "sokoban",
+      "metric": "engagement",
+      "human_difference": 0.0,
+      "ai_difference": -0.20000000000000018,
+      "human_direction": "no_change",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "sokoban",
+      "metric": "functionality",
+      "human_difference": 0.0,
+      "ai_difference": -0.40000000000000036,
+      "human_direction": "no_change",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false
+    },
+    {
+      "game": "sokoban",
+      "metric": "willingness_to_continue",
+      "human_difference": 0,
+      "ai_difference": 0.0,
+      "human_direction": "no_change",
+      "ai_direction": "no_change",
+      "same_direction_including_ties": true
+    },
+    {
+      "game": "sokoban",
+      "metric": "total_score",
+      "human_difference": 0,
+      "ai_difference": -0.5999999999999979,
+      "human_direction": "no_change",
+      "ai_direction": "decrease",
+      "same_direction_including_ties": false,
+      "human_paired_sample_sd": 2.1908902300206643,
+      "human_pair_counts": {
+        "no_change": 3,
+        "increase": 2,
+        "decrease": 1
+      }
+    }
+  ],
+  "human_paired_differences": [
+    {
+      "participant_id": "P01",
+      "game": "water-sort",
+      "engagement": 1,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 1
+    },
+    {
+      "participant_id": "P02",
+      "game": "water-sort",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P03",
+      "game": "water-sort",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P04",
+      "game": "water-sort",
+      "engagement": -2,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": -2
+    },
+    {
+      "participant_id": "P05",
+      "game": "water-sort",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": -1,
+      "total_score": -1
+    },
+    {
+      "participant_id": "P06",
+      "game": "water-sort",
+      "engagement": 0,
+      "functionality": 2,
+      "willingness_to_continue": 1,
+      "total_score": 3
+    },
+    {
+      "participant_id": "P01",
+      "game": "gem-match",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": -1,
+      "total_score": -1
+    },
+    {
+      "participant_id": "P02",
+      "game": "gem-match",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P03",
+      "game": "gem-match",
+      "engagement": 2,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 2
+    },
+    {
+      "participant_id": "P04",
+      "game": "gem-match",
+      "engagement": 5,
+      "functionality": 1,
+      "willingness_to_continue": 0,
+      "total_score": 6
+    },
+    {
+      "participant_id": "P05",
+      "game": "gem-match",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P06",
+      "game": "gem-match",
+      "engagement": 1,
+      "functionality": -1,
+      "willingness_to_continue": -1,
+      "total_score": -1
+    },
+    {
+      "participant_id": "P01",
+      "game": "2048",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P02",
+      "game": "2048",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": -1,
+      "total_score": -1
+    },
+    {
+      "participant_id": "P03",
+      "game": "2048",
+      "engagement": -1,
+      "functionality": -2,
+      "willingness_to_continue": 2,
+      "total_score": -1
+    },
+    {
+      "participant_id": "P04",
+      "game": "2048",
+      "engagement": 0,
+      "functionality": 2,
+      "willingness_to_continue": 0,
+      "total_score": 2
+    },
+    {
+      "participant_id": "P05",
+      "game": "2048",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P06",
+      "game": "2048",
+      "engagement": -1,
+      "functionality": 3,
+      "willingness_to_continue": 0,
+      "total_score": 2
+    },
+    {
+      "participant_id": "P01",
+      "game": "sokoban",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P02",
+      "game": "sokoban",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P03",
+      "game": "sokoban",
+      "engagement": -2,
+      "functionality": 3,
+      "willingness_to_continue": 1,
+      "total_score": 2
+    },
+    {
+      "participant_id": "P04",
+      "game": "sokoban",
+      "engagement": 0,
+      "functionality": -3,
+      "willingness_to_continue": -1,
+      "total_score": -4
+    },
+    {
+      "participant_id": "P05",
+      "game": "sokoban",
+      "engagement": 0,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 0
+    },
+    {
+      "participant_id": "P06",
+      "game": "sokoban",
+      "engagement": 2,
+      "functionality": 0,
+      "willingness_to_continue": 0,
+      "total_score": 2
+    }
+  ],
+  "sensitivity": [
+    {
+      "game": "water-sort",
+      "rule": "Both versions must have a goal/out-of-moves/game-over/budget-cap observed stop; paired exclusions only.",
+      "retained_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ],
+      "n_pairs": 5,
+      "mean_total_difference": -0.4
+    },
+    {
+      "game": "gem-match",
+      "rule": "Both versions must have a goal/out-of-moves/game-over/budget-cap observed stop; paired exclusions only.",
+      "retained_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ],
+      "n_pairs": 5,
+      "mean_total_difference": 1.4
+    },
+    {
+      "game": "2048",
+      "rule": "Both versions must have a goal/out-of-moves/game-over/budget-cap observed stop; paired exclusions only.",
+      "retained_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "n_pairs": 6,
+      "mean_total_difference": 0.3333333333333333
+    },
+    {
+      "game": "sokoban",
+      "rule": "Both versions must have a goal/out-of-moves/game-over/budget-cap observed stop; paired exclusions only.",
+      "retained_participants": [
+        "P01",
+        "P02",
+        "P05",
+        "P06"
+      ],
+      "n_pairs": 4,
+      "mean_total_difference": 0.5
+    }
+  ],
+  "human_protocol": {
+    "deviation_flags": 11,
+    "declared_observed_stop_mismatches": 9,
+    "retained_prior_attempts": 1,
+    "devices": {
+      "keyboard_mouse": 40,
+      "touch": 8
+    }
+  }
+}

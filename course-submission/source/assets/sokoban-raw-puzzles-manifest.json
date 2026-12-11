@@ -1,0 +1,2757 @@
+{
+  "format": 1,
+  "purpose": "Losslessly restore unchanged upstream raw puzzle/precache inputs independently to both variants. Runtime xsb-concat collections remain unpacked.",
+  "archive_sha256": "a5a51588f13c953e6dde354c548e612cc08367e7e55764f942587972db08092a",
+  "files": [
+    {
+      "name": "1,000,001candlelights.xsb",
+      "sha256": "e9346f4b72e4efb69171fafcf6c167ce8a8692cd73ee4d3ec637bfa93c450fbd",
+      "bytes": 82426
+    },
+    {
+      "name": "1,000,002candlelights.xsb",
+      "sha256": "5bf7b0c9f1a1fe6c853ab9190fdd9e236acc3c4bb628b1ec8e3f44e8279faf3a",
+      "bytes": 11716
+    },
+    {
+      "name": "100,000movesonly.xsb",
+      "sha256": "49bb3426e9e8ac0761aef14f1c0b420e17fd18c7902564a7bda5cd4307e37fcc",
+      "bytes": 260244
+    },
+    {
+      "name": "100Boxes.xsb",
+      "sha256": "5ef006a0d3b4b007a96c5549486f10ea96b773aba166d804a43aa1ac42968e8c",
+      "bytes": 3296
+    },
+    {
+      "name": "12Blocks.xsb",
+      "sha256": "cc19b01085e25be67338b3cc9d7f7c7eb3524c6ca721b81862eae2f28d0b2b7f",
+      "bytes": 7815
+    },
+    {
+      "name": "23x11.xsb",
+      "sha256": "2fc213a6f167ea23b3bef8e9548a6a25a3f34f99d9a6c350c6e82ae3c0ffd550",
+      "bytes": 1789
+    },
+    {
+      "name": "4REC.xsb",
+      "sha256": "b351673f5a6fad4fc3ed31be322cbfc82e97c62be1fb7091c30764beb117e4f3",
+      "bytes": 12911
+    },
+    {
+      "name": "696.xsb",
+      "sha256": "3e908e2d866b3d384e9d8f1f4399dd44d37c873dc32fb8f4d119033f89fe3c02",
+      "bytes": 137078
+    },
+    {
+      "name": "81.xsb",
+      "sha256": "53e9a01ef2286795df4d6e51394c5e13705ae4fd2a04935ab5e2b38a234dbb1d",
+      "bytes": 6252
+    },
+    {
+      "name": "A.K.K.Informatika.xsb",
+      "sha256": "d7eb1f5756e8c30e372ed4466ca65885e8f05775d466bdcf623eb25a520fef6d",
+      "bytes": 5799
+    },
+    {
+      "name": "ABHT01.xsb",
+      "sha256": "80f975289b6fcccc2c29ea0e6a11925fa22676bce4569ecfde6899ea213ee88b",
+      "bytes": 53268
+    },
+    {
+      "name": "ABHT02.xsb",
+      "sha256": "a916749482d2fb9ad8397d2e13d64084734a03a7af4b39b3d70e20772118a5af",
+      "bytes": 63270
+    },
+    {
+      "name": "ABHT03.xsb",
+      "sha256": "82c9a6bacf1065bbeb063dd758771861ce5d44cf874e7a42f05fefb26db9d5be",
+      "bytes": 60425
+    },
+    {
+      "name": "AC-Smileys.xsb",
+      "sha256": "9d33ae7cc846e5c729ab8257bb3fe712c6551191c120214b970c048f1b4b189b",
+      "bytes": 5871
+    },
+    {
+      "name": "AC-Smileys_2.xsb",
+      "sha256": "6c2eb5e687ac8e8669514691d2b7d86579dc19d75ef719fe44397579fe5febdb",
+      "bytes": 29005
+    },
+    {
+      "name": "AC-Smileys_3.xsb",
+      "sha256": "27f897a7e15c8c3318bfa993e3a1483f6e37e533456432d3348dcb7d4991d48c",
+      "bytes": 48588
+    },
+    {
+      "name": "ACDiamonds.xsb",
+      "sha256": "7eeee06e348eb93aa299634e4eb3ed4feb1104a5f41a68aa1c8c80f48749bd36",
+      "bytes": 4996
+    },
+    {
+      "name": "ACEasy.xsb",
+      "sha256": "503c8ebc464ed850ec409a43cf11be4ee5eb29180cc5ac6374cb2b1397cc004f",
+      "bytes": 6250
+    },
+    {
+      "name": "ACSelected.xsb",
+      "sha256": "f662065b2a8d97a1770164ff313f2729b6a9767fdc96946990da39aa828e2118",
+      "bytes": 14483
+    },
+    {
+      "name": "ACSmileys4.xsb",
+      "sha256": "137be04c0d89fb6b9103b5896b47e9768c85a768205c10dd3666dbfb8c3b752f",
+      "bytes": 38470
+    },
+    {
+      "name": "Aeternus.xsb",
+      "sha256": "810145912e3a2aea0c6ab7388a6b0dfc50b60d8fcb03dc815764680420a0a474",
+      "bytes": 40224
+    },
+    {
+      "name": "Alakina.xsb",
+      "sha256": "5793d6155eef8f346487882436a98478b311b3a675e934bdd56d2358f89e740c",
+      "bytes": 14578
+    },
+    {
+      "name": "Albe.xsb",
+      "sha256": "a1712f2026616c19682bad2cb26b6e723fceb0144ecd351802263bd42c8cd659",
+      "bytes": 20845
+    },
+    {
+      "name": "Alberto.xsb",
+      "sha256": "3a933e99a16ee0537010daf69b613b465f7fa4db4906ef3abbe65097b4e7f153",
+      "bytes": 15436
+    },
+    {
+      "name": "AlbertoGarcia.xsb",
+      "sha256": "ad4c791274535e6bb09db944b5a4b46c16ac7241a85f52c23b5d3c88644e6a5f",
+      "bytes": 11681
+    },
+    {
+      "name": "AlbertoGarcia2.xsb",
+      "sha256": "a8d35c5df0e7e9118171369577fe68275944e7c74da8cefd33d79288805365d6",
+      "bytes": 34956
+    },
+    {
+      "name": "AlbertoGarcia3.xsb",
+      "sha256": "f0144e533aebb6109a9c5d1e105febb07c5fe573f83960d678f751d832e39fff",
+      "bytes": 22490
+    },
+    {
+      "name": "AlbertoGarcia4.xsb",
+      "sha256": "99898504dbf36b2975e755b3c355355152b859a1cc640f4d055b717065dd51ec",
+      "bytes": 8627
+    },
+    {
+      "name": "AlbertoGarciaArranged.xsb",
+      "sha256": "d57ad0cce6415e166f3fc17180633acc027fa7ed8c8105126dfbc55bbe12dfe9",
+      "bytes": 139635
+    },
+    {
+      "name": "AlbertoGarciaPlus2.xsb",
+      "sha256": "74c5db3445a0deb7b99b681639a4fa338066cb627c4bc9d229885d871ff8c128",
+      "bytes": 85534
+    },
+    {
+      "name": "AlbertoMultipack.xsb",
+      "sha256": "5224d2ef069587875a19d8c5cb2daab727ff97c422c96dbaec0d235fca935f22",
+      "bytes": 102394
+    },
+    {
+      "name": "Albizia.xsb",
+      "sha256": "7fa349702ef8c6abad41256efe2852dcb91dabd09b32636c870ffd8c22629535",
+      "bytes": 7715
+    },
+    {
+      "name": "Alejandro.xsb",
+      "sha256": "077a6aff83b86729fb267e5ac1c8703bb773a864269d9ba4d874dc433f5fc4c6",
+      "bytes": 15032
+    },
+    {
+      "name": "AllRemodels.xsb",
+      "sha256": "96ce7e32483caefa0c5bb55efc28e274b4cbda0ac1ae1fe0ea9e515a69ad5eed",
+      "bytes": 69911
+    },
+    {
+      "name": "AlphabetSoup.xsb",
+      "sha256": "6000698410787eb519210692fadb75ec254362122c9afa0f9085f6097e66b202",
+      "bytes": 12476
+    },
+    {
+      "name": "AmazingOrimazing.xsb",
+      "sha256": "1a2dabbe6656493b5a1d7be68a67ff58abed72e7d2212fc69247298971ff0163",
+      "bytes": 8970
+    },
+    {
+      "name": "Anomaly.xsb",
+      "sha256": "e571a8738aa4d422f9d81376ae868f45adf06d53de10f451b47ff9c14c8fa084",
+      "bytes": 6207
+    },
+    {
+      "name": "Anomaly2.xsb",
+      "sha256": "087700c26cc667dfd2a2b91842271e356d0f344ab603cbffb14d9e443085f051",
+      "bytes": 5255
+    },
+    {
+      "name": "Anomaly3.xsb",
+      "sha256": "e429ed2cbf1fbf891cc6606034bc8f5000241249e51be2feb7186fff002666d2",
+      "bytes": 5658
+    },
+    {
+      "name": "ArmadaCollection1.xsb",
+      "sha256": "08539891820a01076520c8cd76d4bb54398135ad547444326b06a70b4acd7eac",
+      "bytes": 2450
+    },
+    {
+      "name": "Aruba1.xsb",
+      "sha256": "6d9caf543dd7c984dd3d4bf993b109dbb1ec9da74c77a08777110e959a72ac8f",
+      "bytes": 1885
+    },
+    {
+      "name": "Aruba10.xsb",
+      "sha256": "61828c6cbd1c5ffab9071006fff3da5c12f262dca619369fed59a63573f648aa",
+      "bytes": 43896
+    },
+    {
+      "name": "Aruba2.xsb",
+      "sha256": "bc0a0a8369518021077ce1e3f0a4cce70e203eab21176e08be7ca8a63dba2c5d",
+      "bytes": 2616
+    },
+    {
+      "name": "Aruba3.xsb",
+      "sha256": "e22c2bba4a9c1c08bff7ecdaeca6983a7d802c89d23c35058d72a3fb8643eec3",
+      "bytes": 9322
+    },
+    {
+      "name": "Aruba4.xsb",
+      "sha256": "569dab28edced88b71a694835affa6c51a087e5aa534816c7d3785f9389a45a9",
+      "bytes": 17969
+    },
+    {
+      "name": "Aruba5.xsb",
+      "sha256": "4c5a686c2977837a055f60c82e2a85efdbd974c6e2c70404bc1f943a2dca64ce",
+      "bytes": 11732
+    },
+    {
+      "name": "Aruba6.xsb",
+      "sha256": "a7966ad5fa947ab568a6c9c1253243abd6c9144528ed7101485eadc1c89915fe",
+      "bytes": 20632
+    },
+    {
+      "name": "Aruba7.xsb",
+      "sha256": "247a49ee5d4f04cab50ec3119f389a3991126cbe24a706a6fa35a398b830f90f",
+      "bytes": 22665
+    },
+    {
+      "name": "Aruba8.xsb",
+      "sha256": "820f8c39d3b14015a5dc383a46f26934422d28bda483492ade529553735df9f9",
+      "bytes": 34473
+    },
+    {
+      "name": "Aruba9.xsb",
+      "sha256": "bb6095cacdfe42483a2f17f76742cf5fa2126ed80a88cf73acf8ea89139dd314",
+      "bytes": 24457
+    },
+    {
+      "name": "Atlas01.xsb",
+      "sha256": "e216d9ec89f460e3535704fda9dfb6501dfd91338d015d8d3d04f05af8f6c77c",
+      "bytes": 98133
+    },
+    {
+      "name": "Atlas02.xsb",
+      "sha256": "c43aa236a0aca93ef18eab8ff1c5307334caa1095c871529ca6b636d68de4621",
+      "bytes": 158477
+    },
+    {
+      "name": "Atlas03.xsb",
+      "sha256": "6f68f5a4c1f7088c5a67d46612227a492b1c1f7b2ecdcced756437b03a27fbe9",
+      "bytes": 136217
+    },
+    {
+      "name": "Atlas04.xsb",
+      "sha256": "441b5d1c2f9ee6166e49847b93412f279751156cf7bb352c9d772c7cc31b088c",
+      "bytes": 83725
+    },
+    {
+      "name": "Atlas05.xsb",
+      "sha256": "a6ec8e7ae0e49d72fa2491cc60abd22a06bafd435a7069169c4c8fbe818bc218",
+      "bytes": 117539
+    },
+    {
+      "name": "Atlas06.xsb",
+      "sha256": "baad9eb050db5524b32eaedc6a53c2cf763a9c74b1229961b75d29a820934125",
+      "bytes": 92978
+    },
+    {
+      "name": "Atlas07.xsb",
+      "sha256": "9fab4fd96805b082e490c86918049d6ef6ab2c7f477b07444f9668b6f540c729",
+      "bytes": 145462
+    },
+    {
+      "name": "Atlas08.xsb",
+      "sha256": "2ff10c3dcd9fff197e3374f43785a9b5d6b05886bbc3012af946cfc0d5b6c10a",
+      "bytes": 116996
+    },
+    {
+      "name": "Atlas09.xsb",
+      "sha256": "4d38a16c81a5b1888ba2d3e7dae470f5b0d2a0dfa07fd13461db1a893e7b4c36",
+      "bytes": 134089
+    },
+    {
+      "name": "Atlas10.xsb",
+      "sha256": "b62a11e63c1ee3a8649324249dc416784ac4020e8940e135aeea94dcb5c253f0",
+      "bytes": 99772
+    },
+    {
+      "name": "Attrition.xsb",
+      "sha256": "9b245e8002f6af723e00b19d6ed32af5dcf3e642df5b72cdafa0272bd01e6740",
+      "bytes": 10038
+    },
+    {
+      "name": "Attrition05.xsb",
+      "sha256": "307636c3888422c0d09d383a03d188649decc7cef3292d8d244fc9437b7072ab",
+      "bytes": 574
+    },
+    {
+      "name": "Attrition2.xsb",
+      "sha256": "f84732526f8bef77744dfd586c5e0005ad4416eeae785f85e3bffa64d7b78653",
+      "bytes": 4870
+    },
+    {
+      "name": "Attrition3.xsb",
+      "sha256": "380675bc177cee6aaaa139108af2e171bc511f6106c97e5187d044c7835ca75d",
+      "bytes": 62032
+    },
+    {
+      "name": "Attrition4.xsb",
+      "sha256": "416a8c1db56a8af13f6fd58e5c703e3dfb22f1a40491d7e872bde4207e7dfdee",
+      "bytes": 12220
+    },
+    {
+      "name": "Avala.xsb",
+      "sha256": "200bbba95c628319b3818e6085d9bc85e045bdaf0daf9e26663ccab70a8844a5",
+      "bytes": 5584
+    },
+    {
+      "name": "Backtoorigins.xsb",
+      "sha256": "65b011a16b8ec9c17b5216a4f0ceb484f12326eeab032b9bd8dd94eace43ed7c",
+      "bytes": 3487
+    },
+    {
+      "name": "BanjaKoviljaca.xsb",
+      "sha256": "eae3c73198fd6deda999849e053b2cba11cc2e6d1bdaca7cd98202cba53522a3",
+      "bytes": 8884
+    },
+    {
+      "name": "Barona.xsb",
+      "sha256": "ef9028ac3c418141da25b50c3c09e6ffd09f54254fa998ef0dc30d663c621695",
+      "bytes": 5822
+    },
+    {
+      "name": "Beear.xsb",
+      "sha256": "c61c62fc527ef27d091f8f45ece65e15de74ae316a8d9e2101faa2a60bd3cc47",
+      "bytes": 34994
+    },
+    {
+      "name": "BeijingOlympics.xsb",
+      "sha256": "01646370146702560c96df26342c700ebd6fb871e226e67ce0608140bdd13bc0",
+      "bytes": 92646
+    },
+    {
+      "name": "BigBen.xsb",
+      "sha256": "031eace95e4d9043dab65c5784395063b1efb8e36bade4156801e79e4d8b09ff",
+      "bytes": 4520
+    },
+    {
+      "name": "Birthday.xsb",
+      "sha256": "5587630705fd780d154b617209dc2afbf322b941c05641d8bfc59003228dcb6f",
+      "bytes": 112608
+    },
+    {
+      "name": "Blazz.xsb",
+      "sha256": "f1d7c56632a3fa1349ac88c38343b022c47e012caeb7b4a357e6b52ca96a993e",
+      "bytes": 5875
+    },
+    {
+      "name": "Blazz2.xsb",
+      "sha256": "a3c43e2ed93997f4e5340ab94d5636123f29959f29a1a7c36b3286ff32a0401d",
+      "bytes": 5900
+    },
+    {
+      "name": "Blocks.xsb",
+      "sha256": "ffe3d5e5792cea99e170967f4ab13d7d727464c9f3688380d83d6e8d96076176",
+      "bytes": 1149
+    },
+    {
+      "name": "Boring.xsb",
+      "sha256": "4923ed34ec84626b32aaad3af0cfd490745995b885695ad71f6e07a58e8279eb",
+      "bytes": 3309
+    },
+    {
+      "name": "Boxxle1.xsb",
+      "sha256": "c79d9683bd238951b05f34e18c77931c50cde035454be036a027cf59fb573fad",
+      "bytes": 60040
+    },
+    {
+      "name": "Boxxle2.xsb",
+      "sha256": "d48ea0ae37d9373870e38ba5bf01384ea848debd7a86813b13f1d0dbca0e77f9",
+      "bytes": 46721
+    },
+    {
+      "name": "Brainsport.xsb",
+      "sha256": "46f233868d793cd473b73c9ebbd18914b562fed3c1b020ae85321ea655924a12",
+      "bytes": 26575
+    },
+    {
+      "name": "BrainsportExtreme.xsb",
+      "sha256": "71c1616e456106410d06241de1f0681382c97a1f4ccfbb4f57c7bdaf4f298f2f",
+      "bytes": 16541
+    },
+    {
+      "name": "BravoPremysilZika.xsb",
+      "sha256": "3084333989c97493923b424059700929c6654fbbeb7b2983be79de3c1abb2536",
+      "bytes": 2250
+    },
+    {
+      "name": "BrianKentsSokoban2KsSokoban2K.xsb",
+      "sha256": "aedb5bd18f9b9587887b9f7b8eb8930cd60e1c2a7695d52af9514c1a2735fd2f",
+      "bytes": 13162
+    },
+    {
+      "name": "Bringamosa.xsb",
+      "sha256": "985b71fed633672a6377b1805c1f013eea589cf611bb06470bc98c702f453301",
+      "bytes": 97224
+    },
+    {
+      "name": "BrunaMaria.xsb",
+      "sha256": "03aa5874437b778aad26d72055d531c6b7180c024e6b9db7622da60d9a3284db",
+      "bytes": 29387
+    },
+    {
+      "name": "BrunoDruille.xsb",
+      "sha256": "e6c665ef2e4a263038a58f0860501b80099374ca2d0eb9797809251fa23e739b",
+      "bytes": 22588
+    },
+    {
+      "name": "Bugs1005collections.xsb",
+      "sha256": "2eb297af8667747a79bab888fe7e31ce10e2dc5e31efe076e5fbe80f53b6d21c",
+      "bytes": 304618
+    },
+    {
+      "name": "Bugs509collection.xsb",
+      "sha256": "ff7f903b1685372d14eb7f598730e4733fd376afeda446df4001d98e93e09dab",
+      "bytes": 156974
+    },
+    {
+      "name": "Bugs550collection.xsb",
+      "sha256": "a674c51958cf31becafc5abace793241f7c7dbba5c0418fbd54a16d134dac327",
+      "bytes": 172857
+    },
+    {
+      "name": "BugsCollection138.xsb",
+      "sha256": "c3326e0508adfa0ded45bc6bbab86df28b6ddee2bdf9af5328d61ad396a94b5e",
+      "bytes": 80281
+    },
+    {
+      "name": "BugsCollection97.xsb",
+      "sha256": "180aa6faa9c7df96e00726b1f6fcdef1baa9ae4f19157bbe143efdc6d37af1b2",
+      "bytes": 19731
+    },
+    {
+      "name": "Bugscollection.xsb",
+      "sha256": "bdfb16210578f04f48363f9aa4728b5457ddf3bdb4dc03ed21068834bb4dc381",
+      "bytes": 13043
+    },
+    {
+      "name": "Bugscollection2.xsb",
+      "sha256": "b4678041febc07773c5f4b78a1d618e101138b37004ff097e557d1fd78d204fe",
+      "bytes": 21591
+    },
+    {
+      "name": "Bugscollection3.xsb",
+      "sha256": "8ac286ff497808d2f88ab1a2f5c3f69dcf56278a21ca308121eba06c26dc78f5",
+      "bytes": 21675
+    },
+    {
+      "name": "Bugsspecialcollection.xsb",
+      "sha256": "11ae5a04a76211857910fbc0333ba8717ab989f696d5397e7034b22e35c1d9f2",
+      "bytes": 22003
+    },
+    {
+      "name": "C-Soko.xsb",
+      "sha256": "8a7b3ad1c57875485dcb89b78e45d1f61150c2350f5ee70ba373b889f98ffb94",
+      "bytes": 8645
+    },
+    {
+      "name": "Cadushi.xsb",
+      "sha256": "f805217a14ee8e8b2ab7c784aa50b46d281a33742307b7fa496f3dbf97fb3d9c",
+      "bytes": 32551
+    },
+    {
+      "name": "Calx.xsb",
+      "sha256": "fc1da18c72355bda042dce2f6166bc32fe4d682ae8773ebe949d79bf4bbc0fae",
+      "bytes": 5600
+    },
+    {
+      "name": "Cappuccino.xsb",
+      "sha256": "b5cd4aabba848c33156415d366e043a60da698fe69ac2193a58a67c2215ee2b9",
+      "bytes": 69752
+    },
+    {
+      "name": "CargoBayDeluxe.xsb",
+      "sha256": "9ca4ad7ee7b94ab7ae1035ced263eef9226fee36a01eab26dcfa0e012b774743",
+      "bytes": 29976
+    },
+    {
+      "name": "Cer.xsb",
+      "sha256": "f9303410a097c52428320b250edeeea82c598f55ab88c0dff99f26cfc295dba0",
+      "bytes": 10166
+    },
+    {
+      "name": "ChaoticCatalysts.xsb",
+      "sha256": "a89e98885938dd9046065307189840bcf714bea27ff7618a969d74dd6dacbceb",
+      "bytes": 5459
+    },
+    {
+      "name": "ChoribanLevels.xsb",
+      "sha256": "f8094b01398489f1e3fc56463fe1b025be6bfae44318e8750269182aecf48239",
+      "bytes": 6491
+    },
+    {
+      "name": "ChrysalisCollection.xsb",
+      "sha256": "5459822e270d88f98665f035f58f6364c7974e514e396b73cafd08467d834c4a",
+      "bytes": 15015
+    },
+    {
+      "name": "ChrysalisCollection10.xsb",
+      "sha256": "6aef1b3be0cb0b5aed698712b0556ee8712be1dfbe4d9df209ebb1019210a6dd",
+      "bytes": 15153
+    },
+    {
+      "name": "ChrysalisCollection2.xsb",
+      "sha256": "a5dfdbf2bd20d23b050f5521c61ea5e67fbce4307c1a7f5035273b22e026bb4b",
+      "bytes": 15410
+    },
+    {
+      "name": "ChrysalisCollection3.xsb",
+      "sha256": "639860d2e37d049916a43fdb367f0dc64f2653a310dffbd0fa2193655cd5f331",
+      "bytes": 9183
+    },
+    {
+      "name": "ChrysalisCollection4.xsb",
+      "sha256": "14f19bebfe0459aad0e9e20a0be26a83aae6aece515ea0f6c9a278a782bc4019",
+      "bytes": 9486
+    },
+    {
+      "name": "ChrysalisCollection5.xsb",
+      "sha256": "a782877613624aa2047317ec0e165db8e9cc1b05db218d4f135d59be2743d74e",
+      "bytes": 7649
+    },
+    {
+      "name": "ChrysalisCollection6.xsb",
+      "sha256": "25c490b09591dbb89f3ea921782b64d447894f0ed79e046448d6a810460379ad",
+      "bytes": 9415
+    },
+    {
+      "name": "ChrysalisCollection7.xsb",
+      "sha256": "9638969f9c37e4895d09a4b4bfb58baf542bf284dd3611b3b6aa9b2bd6235687",
+      "bytes": 32142
+    },
+    {
+      "name": "ChrysalisCollection8.xsb",
+      "sha256": "04e5695a6e7118252c1ca46d6c8faed7253845924031447661cb1e79cbef33e4",
+      "bytes": 12284
+    },
+    {
+      "name": "ChrysalisCollection9.xsb",
+      "sha256": "7057264a6c0e4b431b1bed609504aa472344efbe02b25e710cacc89d757f2d32",
+      "bytes": 19860
+    },
+    {
+      "name": "ChrysalisVariations01.xsb",
+      "sha256": "ffb0ef0c57608193972c15d0c0e0c9dd92d37569215aa68947bce79cbb04bc4a",
+      "bytes": 15974
+    },
+    {
+      "name": "ChrysalisVariations02.xsb",
+      "sha256": "53662989c376d5ca06148f0d20dd72a8d67c8dbfcd17102e66739ac505afa245",
+      "bytes": 5909
+    },
+    {
+      "name": "Chuchubi01.xsb",
+      "sha256": "26d7c3faddd473d9bfceb13ccb7b2ed047258aea3de1f18f1622738ba79f8bb5",
+      "bytes": 104933
+    },
+    {
+      "name": "Chuchubi02.xsb",
+      "sha256": "628bb9b8a6a7571d3582e5318ccd790983916b9d1f441aac8acea27939d830a7",
+      "bytes": 131711
+    },
+    {
+      "name": "Chuchubi03.xsb",
+      "sha256": "46e69e016e3ff93630c92f184f1965ef854e11dc839d73bd50cd68b33b0eee7f",
+      "bytes": 237959
+    },
+    {
+      "name": "Chuchubi04.xsb",
+      "sha256": "92bf6457327dfcc1ec0abf5574586d4ba568f970093aa336cf657adf9372b0e5",
+      "bytes": 222497
+    },
+    {
+      "name": "Chuchubi05.xsb",
+      "sha256": "b65b75914c73b4cc031b103d448bbbe319c4faf30bc9b02a0bebccb41f8dd053",
+      "bytes": 144705
+    },
+    {
+      "name": "Chuchubi06.xsb",
+      "sha256": "2edf782c1ce81a756a305482151e5ed3ff3f8a546a2967a7c70c0e857e34c836",
+      "bytes": 75178
+    },
+    {
+      "name": "Chuchubi07.xsb",
+      "sha256": "b91950e5db0fd6a9747d9e2829f3214a2f49e8d5dca05a60e6f2549d6f1b39dc",
+      "bytes": 86305
+    },
+    {
+      "name": "Chuchubi08.xsb",
+      "sha256": "44916dbed81a001b3259dcfbb5bb321b43054dbdc3bcd6000d142c39b73bc282",
+      "bytes": 53752
+    },
+    {
+      "name": "Chuchubi09.xsb",
+      "sha256": "ed751af1db68ea481380b3df513f9abbbffb9f1333a5812957a0e48ef3099661",
+      "bytes": 85863
+    },
+    {
+      "name": "Chuchubi10.xsb",
+      "sha256": "ddfd59596572b00da9defc49b24bf56d085842f5bd9a6a6f02311722ddd505e7",
+      "bytes": 51242
+    },
+    {
+      "name": "Chuchubi11.xsb",
+      "sha256": "f6dae22d8c2919ee2a6f9a28f3c52f8885aad6e2f8b6c0670a06c49df6f37646",
+      "bytes": 62731
+    },
+    {
+      "name": "Chuchubi12.xsb",
+      "sha256": "e8ee915b4749a94f7a275cf3d996e975d7304807dd78ecaa3730ebf20f471551",
+      "bytes": 62311
+    },
+    {
+      "name": "Chuchubi13.xsb",
+      "sha256": "3328c5118724b8bbb8637bcddb78ca0af926e33ff8c983cac1b60e158bb5348e",
+      "bytes": 73206
+    },
+    {
+      "name": "Chuchubi14.xsb",
+      "sha256": "a9ce8eab82b43b52e28654ea37a48273fa8c34520692c5b4a75ba2742469943f",
+      "bytes": 75146
+    },
+    {
+      "name": "Chuchubi15.xsb",
+      "sha256": "15457fac0a0b183203ebe3494d805a66f2aca4d4ba0ba64719d4cadef559ab16",
+      "bytes": 54510
+    },
+    {
+      "name": "Classic.xsb",
+      "sha256": "d825926f4a6724a353c2f88bc81232d161814c68e0958bfd6c601c30f5116475",
+      "bytes": 19310
+    },
+    {
+      "name": "Cocktail.xsb",
+      "sha256": "7872856961a2edc232bcd2d98399bf85b7225b8e51a6bb1d3454f5ade0fa887b",
+      "bytes": 5556
+    },
+    {
+      "name": "CompactCatalysts.xsb",
+      "sha256": "2adf1790b43c0e96daba0fcf39fce15064bef60a6bfc4664242f7de417943dd2",
+      "bytes": 24037
+    },
+    {
+      "name": "CompactCatalysts02.xsb",
+      "sha256": "408bb962f682bd8c11895620468d772515a0513c3efbaf7531d6a493bcdef5c4",
+      "bytes": 23344
+    },
+    {
+      "name": "ComplexSimplicity.xsb",
+      "sha256": "edc718f5814ba2d4b80a35d5181b95065c5ba7554147d30ba60e9b6b33517865",
+      "bytes": 9540
+    },
+    {
+      "name": "Cookie.xsb",
+      "sha256": "796aead5e84626d5e14f2b4444ef097372e4e15f47e46fa29ab9d2e470265de9",
+      "bytes": 5340
+    },
+    {
+      "name": "Cosmac.xsb",
+      "sha256": "8ff35bbfc519fc68924a337ed75d4dbc734d42abcbbfc953f4fd26600fe9b924",
+      "bytes": 19086
+    },
+    {
+      "name": "Cosmac10.xsb",
+      "sha256": "abd30c99e1c335df3607c9b3bec2fdfb0e082dca3d3138bb954d1aec63a960ca",
+      "bytes": 55396
+    },
+    {
+      "name": "Cosmac2.xsb",
+      "sha256": "a245886833151b16c8885f03cf7b68bf83307f86f33040b2ab91d0c71c8236e1",
+      "bytes": 76837
+    },
+    {
+      "name": "Cosmac3.xsb",
+      "sha256": "feef22ed2ae3847365ca0eecd9e6e82f6ea7ad8a9f71f979d283455b4c280217",
+      "bytes": 25067
+    },
+    {
+      "name": "Cosmac4.xsb",
+      "sha256": "781a8372cd693b7d20bd604a0339840fbb3fa3f4c0a4d4f682266267a411b797",
+      "bytes": 69845
+    },
+    {
+      "name": "Cosmac5.xsb",
+      "sha256": "b32d2cd1673df1cfbb3f8eb136779c93977cc01383a994c48b118772b3f3fca0",
+      "bytes": 29037
+    },
+    {
+      "name": "Cosmac6.xsb",
+      "sha256": "9e4e129780097d17fc6b06ace346a6731daa5d3029947bcf9af4fa0069a8adf9",
+      "bytes": 36975
+    },
+    {
+      "name": "Cosmac7.xsb",
+      "sha256": "6365ffe20f9487c47bfa2ad88a5f8acd8e72ce03517d0f72462daebe7d689259",
+      "bytes": 12073
+    },
+    {
+      "name": "Cosmac8.xsb",
+      "sha256": "a526b041ae6271304ba5cd814a3163d18ec2bae9ee983dea31f6dd3b2b5003d3",
+      "bytes": 46573
+    },
+    {
+      "name": "Cosmac9.xsb",
+      "sha256": "7e4ff75c47aab4c36c9a8da0749b1d5a5ff59d4a45f8125f8efacd42093dd9e3",
+      "bytes": 45014
+    },
+    {
+      "name": "Cosmonotes.xsb",
+      "sha256": "45babd599a1f6d8f84ecd170136d676497d35f5f9834e15e955acf3d8c4c92bf",
+      "bytes": 6679
+    },
+    {
+      "name": "Cosmopoly.xsb",
+      "sha256": "5ac78a87a72c0ebab3328b37e9c72657a481e8ec2cf78ec932a2b5c79b88cb3f",
+      "bytes": 5751
+    },
+    {
+      "name": "Cubes&Tubes.xsb",
+      "sha256": "044031ec0bc88a8aa7c1154b2445b0accba169f14d8245ebd71aa2f9c391f7e9",
+      "bytes": 8260
+    },
+    {
+      "name": "DD-1.xsb",
+      "sha256": "5359a1a48a56db4a9d6d857d99fb037bb2b7867d098b77311021d3e642c814d3",
+      "bytes": 26219
+    },
+    {
+      "name": "DD-2.xsb",
+      "sha256": "f29bff5919265cdfae06c285fdda5c502dc3bf9290d758da20404f22369d2b4d",
+      "bytes": 29403
+    },
+    {
+      "name": "DavidW.SkinnerArranged.xsb",
+      "sha256": "6fa9106be021c95692149c8b0b8ffdb8e711393feae5624861f011d693bcefde",
+      "bytes": 155248
+    },
+    {
+      "name": "Demons&Diamonds.xsb",
+      "sha256": "9f0f6e7e0f8e1f39bedf8da592be1d93cf3201aaa364cb969808d091f67de0c6",
+      "bytes": 22642
+    },
+    {
+      "name": "Dimitri&Yorick.xsb",
+      "sha256": "910d54243ff7bce470a0258d2105652269fba640de7ec3380e5f1a26f3916e10",
+      "bytes": 6281
+    },
+    {
+      "name": "Disciple.xsb",
+      "sha256": "20d9aa4347a342a966687f439fb2f382b9a08a3e010cda54196420447a8eee14",
+      "bytes": 20946
+    },
+    {
+      "name": "Drina.xsb",
+      "sha256": "30c8c306eb5594ea49f4459d2f292c8fd16fdb62a7334ccee0fa7c9a5ec9acd3",
+      "bytes": 11403
+    },
+    {
+      "name": "Dunav.xsb",
+      "sha256": "a03780366607330338db46bc01263a5f10afd5a1f3dd57000d181ae42c6b6d44",
+      "bytes": 14430
+    },
+    {
+      "name": "Dushi01.xsb",
+      "sha256": "a7a702f11fe70fcfdfad7ddaffb0b7dfff02c2ca9063b804e73b0fe15c13e996",
+      "bytes": 42561
+    },
+    {
+      "name": "Dushi02.xsb",
+      "sha256": "ea9c935b2467af896024ce75bde336874943a07775172a5dd5336242e4411149",
+      "bytes": 95825
+    },
+    {
+      "name": "Dushi03.xsb",
+      "sha256": "9f37312aa53cdbe6363bf2e90f8e155a531ec9e316fcfb2288eed9e277ef3bc7",
+      "bytes": 72880
+    },
+    {
+      "name": "Dushi04.xsb",
+      "sha256": "d646f1629c4ce847ca180a721b1bb0d38ffb883261f94b7df19b18a069213b40",
+      "bytes": 42112
+    },
+    {
+      "name": "Dushi05.xsb",
+      "sha256": "4b0a4c5a91e6b8d04591bda94f064cd6df841a25f6f5c12bb3de0094f1ef198b",
+      "bytes": 68145
+    },
+    {
+      "name": "Dushi06.xsb",
+      "sha256": "22ccd87374ba5b5c8217231be8ada6ab1c16ef373cb74aa16d1597b2a198393f",
+      "bytes": 66664
+    },
+    {
+      "name": "Dushi07.xsb",
+      "sha256": "e8a62f6029ae793514d1eade3933e396d9adfa5a77317d7ac5859205362de8d7",
+      "bytes": 87569
+    },
+    {
+      "name": "Dushi08.xsb",
+      "sha256": "88f2f38ad105a0a44983161ebe802c74cdcdd5bb9f688bd39d51df5686e816d9",
+      "bytes": 119742
+    },
+    {
+      "name": "Dushi09.xsb",
+      "sha256": "d16d46e05793c08539fc2e761d7c53f3bf8ab89bdb662d84c1bb753551043561",
+      "bytes": 109978
+    },
+    {
+      "name": "Dushi10.xsb",
+      "sha256": "d138d8e51486c88cbb974a436d411a1a59bb3fa6967a2dfab63a044472bb7916",
+      "bytes": 89456
+    },
+    {
+      "name": "Dushi11.xsb",
+      "sha256": "b1f4dcebed1417f85f46b00af3e02c004ab6346278239e7e2fb171757938fa47",
+      "bytes": 62146
+    },
+    {
+      "name": "Dushi12.xsb",
+      "sha256": "3618bb571661e602da99e46e85e8af8474d16222f4455f92d3b7b264aea7db5e",
+      "bytes": 55006
+    },
+    {
+      "name": "Dushi13.xsb",
+      "sha256": "5278617061d5381b122527c8d8954a038195ca21b4954cf34af3c316e1b90205",
+      "bytes": 218950
+    },
+    {
+      "name": "Easy5Boxes.xsb",
+      "sha256": "97fda8329d9c9e01cc1863332005071908283540ee2337fa4ed09533bdb29b29",
+      "bytes": 4890
+    },
+    {
+      "name": "EricF.TchongArranged.xsb",
+      "sha256": "43423eb1a8551779549b3fbdd57146796b378c7ff01b077ee84a9baa30934e80",
+      "bytes": 49239
+    },
+    {
+      "name": "Erika.xsb",
+      "sha256": "cbeb97655698091b649b7b79026b2a59bbbd17a43cc8c16d827e2379cc910f9d",
+      "bytes": 6275
+    },
+    {
+      "name": "ErimSeverCollection.xsb",
+      "sha256": "8d3c35e82a167e5a782f61ea9c81ad6f860a93ee7551f85e3df93a14a925db9d",
+      "bytes": 58018
+    },
+    {
+      "name": "Escapology.xsb",
+      "sha256": "5945e522f99fd8efee1cf5212fae7a0e5580d916acf1c23324acc9905303de96",
+      "bytes": 1658
+    },
+    {
+      "name": "F.Pokornycollection.xsb",
+      "sha256": "9aa4b350a47bae8acc7144842eec5546e875fbdf3f4311fc06a6fb53cdc60ea5",
+      "bytes": 4197
+    },
+    {
+      "name": "Fauxpas.xsb",
+      "sha256": "b1ddffc4ed1b765f8e8411c3374f8ad919721f5d0f84c8b2be72501acaa7a48a",
+      "bytes": 292
+    },
+    {
+      "name": "FibonacciChallenge.xsb",
+      "sha256": "7700653976fd5c8805b402491c402e93a6e08408e6bb5fbcde985c2b7e048827",
+      "bytes": 4658
+    },
+    {
+      "name": "FieryCatalysts.xsb",
+      "sha256": "d21a0236685388aa430eedeb5134624dcc6779af5c55655308759dcffccd068f",
+      "bytes": 5418
+    },
+    {
+      "name": "FiveBrothers.xsb",
+      "sha256": "60dfe53bb5545db7273e407ae6df8f9d06e3253db7850065a08c9903ae0aea16",
+      "bytes": 5035
+    },
+    {
+      "name": "Flatland.xsb",
+      "sha256": "c3672f763ff7744260c4bb239d60032b00c2af48a8d34fe987a915f87370c537",
+      "bytes": 2294
+    },
+    {
+      "name": "Fly.xsb",
+      "sha256": "2c1de235601582b1fc3e225b3baa3672635042247792e487b1d95ff5e0557e50",
+      "bytes": 900
+    },
+    {
+      "name": "Fontana.xsb",
+      "sha256": "7c6ebdcb9b9bec90a69fda9114170fdaa9741fd662b6d8fa0f0c63548814cecc",
+      "bytes": 4666
+    },
+    {
+      "name": "FrantisekPokornycollection.xsb",
+      "sha256": "988d00d7c942c654373d06fe4512817cec761caa34bbf6e91f8f54c0b3017901",
+      "bytes": 18847
+    },
+    {
+      "name": "FunnyTemplateLevels.xsb",
+      "sha256": "dec9c92b389eb57d7432c6a78c9a54291180948e89b1c212d133651111034338",
+      "bytes": 17009
+    },
+    {
+      "name": "Gabi&Jenny.xsb",
+      "sha256": "65fe0b448968b3c23c9e73b2722cadab27ac8afbb44e136d769ac90d77cc9ad4",
+      "bytes": 11429
+    },
+    {
+      "name": "Galadriel.xsb",
+      "sha256": "76db117bfb66ea0dab0b6149a274d20494f40a5de8c2d8d7bb11ef8541c0efb6",
+      "bytes": 37001
+    },
+    {
+      "name": "GameofThrones.xsb",
+      "sha256": "8e4a7e55bd4b35e3f5d2296a331c1f526160192ceb64c1e50902d61fb57e4591",
+      "bytes": 21805
+    },
+    {
+      "name": "Gate.xsb",
+      "sha256": "067a99af2e03baf670869dfc443fbda1dde0bfcab8b6537ecd1e376c2ad46bbe",
+      "bytes": 2174
+    },
+    {
+      "name": "GhislainMartinArranged.xsb",
+      "sha256": "1d6103c2e202022dfb4ef81c5655cda793f8d54f99913ac9c4c6a6e0f294bbb4",
+      "bytes": 18751
+    },
+    {
+      "name": "GreenMachine!.xsb",
+      "sha256": "71b639a4f684c6bbdd4741b04c4854cd96b869258b364762755452697c8604e2",
+      "bytes": 16448
+    },
+    {
+      "name": "GrigChallengeVariation.xsb",
+      "sha256": "a9393d5f61ada970411d7bbfe6600e08039058298172d5162ecf3038ed8d463c",
+      "bytes": 27175
+    },
+    {
+      "name": "Grigr2001.xsb",
+      "sha256": "2836373f43c3b005fbe42fbb6738af548a7e839f628c3321ca41c025f322e401",
+      "bytes": 38420
+    },
+    {
+      "name": "Grigr2002.xsb",
+      "sha256": "76a19352742c7a54617471bfbf7a8c8b9e8cdf27b546256883474d93c74fa3c0",
+      "bytes": 32509
+    },
+    {
+      "name": "GrigrChallenge.xsb",
+      "sha256": "950ed78dcf8c0cf1a7ae7e930cdd11883929dae314eefe3174bea2d7f453c0d2",
+      "bytes": 2332
+    },
+    {
+      "name": "GrigrChallengeRemodeled.xsb",
+      "sha256": "3c9d74b68f7d431d188aa7a7defb006ea1f7afe2081f41e9195d00f73bd9b06f",
+      "bytes": 3677
+    },
+    {
+      "name": "GrigrComet.xsb",
+      "sha256": "15aad5f9bdc13467da246c7cae2fb57f994e41c8a7171185095b703c285f1c73",
+      "bytes": 6718
+    },
+    {
+      "name": "GrigrSpecial.xsb",
+      "sha256": "ec63bf451ae071cf03653591cb0777e82dd2d55a49bab93ae49aeeacb61a63c6",
+      "bytes": 10683
+    },
+    {
+      "name": "GrigrStar.xsb",
+      "sha256": "a2aec19fecb6048b26cb31f0e696ade69a84b12e95d2e57ff68aa52a3ab2d504",
+      "bytes": 3569
+    },
+    {
+      "name": "GrigrSun.xsb",
+      "sha256": "90480c32028de1f21a2d922f6ee40d014c6705d1cac5138ba38d422f0bf8b9db",
+      "bytes": 1251
+    },
+    {
+      "name": "Gucevo.xsb",
+      "sha256": "5356fce8a24bd60f9fd0fd3eb25685a03f51dd7c3d25bb49218f768b3b3de972",
+      "bytes": 8176
+    },
+    {
+      "name": "Guichard.xsb",
+      "sha256": "9e96a5b1e9b751c050fca3fbeca8a61515b203c8f3806a7c9c678f9970c7ac8f",
+      "bytes": 5481
+    },
+    {
+      "name": "GyjgwArranged.xsb",
+      "sha256": "9d578288b0cd9cf67688594897d026142264423c5cf3565f20e8d99edc519d23",
+      "bytes": 19940
+    },
+    {
+      "name": "GyjgwCollection.xsb",
+      "sha256": "6e808530849bda9e9540f2adff42e90d9451e46507a2b16fcd1ff16545b4f534",
+      "bytes": 125822
+    },
+    {
+      "name": "Haikemonocollection.xsb",
+      "sha256": "5dd3e63fa5d85e50e5dc67d32b68241434c2ca693e5c817613d0ade7c37ea297",
+      "bytes": 52070
+    },
+    {
+      "name": "Haikemonocollection2.xsb",
+      "sha256": "862527995dd6dc917d4f7762220c283e7d45590f0f64ef8a8a5e7561aa275765",
+      "bytes": 31879
+    },
+    {
+      "name": "Help.xsb",
+      "sha256": "e46d6a121e694afd71fd2cac6cdddce91a0814b0d85b8e0a4af36bc8b57df047",
+      "bytes": 2410
+    },
+    {
+      "name": "HomzLevels.xsb",
+      "sha256": "afcaff17cb6b8165d11366afbb918994c0cc86978d0fb8b18ce5270108bffb1d",
+      "bytes": 23196
+    },
+    {
+      "name": "HomzLevelsPartII.xsb",
+      "sha256": "b95bafbf3b7d3040335f37255a740d4465c77cd1f797a1e2d9769ec64314b7bf",
+      "bytes": 7985
+    },
+    {
+      "name": "HowardLevels1.xsb",
+      "sha256": "c0b7142a1f3fb974d856d342d992e9ac184439a7d99d1b86136259d401f303fc",
+      "bytes": 47261
+    },
+    {
+      "name": "HowardsFourthSetsFourthSet.xsb",
+      "sha256": "9b9e52d60357538d1a30d7a3a8cfcabee657e6031d819556bf893ef8d0c3b21b",
+      "bytes": 7911
+    },
+    {
+      "name": "HowardsSecondSetsSecondSet.xsb",
+      "sha256": "688c11d694b381e6242a744993e103103763165b5e2c12acfb7db518d5980aa6",
+      "bytes": 7566
+    },
+    {
+      "name": "HowardsThirdSetsThirdSet.xsb",
+      "sha256": "faf847d2a8f2b3013f90dc7c8350a06237d5d384024e530063fe57b62b962b0b",
+      "bytes": 3886
+    },
+    {
+      "name": "InitialTrouble.xsb",
+      "sha256": "4298200ac3138c3d1efaa91c3819e0b773bcedba33363bf0102088cbd675c52d",
+      "bytes": 24475
+    },
+    {
+      "name": "Initiation.xsb",
+      "sha256": "660e25d2e14174bf44fe2df70a8925c204537319d586102b51056fc3023ab50f",
+      "bytes": 133
+    },
+    {
+      "name": "IonicCatalysts.xsb",
+      "sha256": "a9cdd38774162b625b18073f196411d4eb865a944c8f80796ef96341aaa30917",
+      "bytes": 152561
+    },
+    {
+      "name": "IonicCatalystsReprisal01.xsb",
+      "sha256": "7b5813ca709c4ae82e320b1973672b15f511d423f0a98b1ac5a86da472b578d1",
+      "bytes": 10877
+    },
+    {
+      "name": "IonicCatalystsReprisal02.xsb",
+      "sha256": "93492d54c2f92881feb0a19205a4ee65845547d26ef66f82df192e97cafd3095",
+      "bytes": 6574
+    },
+    {
+      "name": "It'sAllGreek.xsb",
+      "sha256": "20948d153cccc15a231f12d5da6082f0a700e8ef98b1cab383d61c1c1e7fe08e",
+      "bytes": 7402
+    },
+    {
+      "name": "JCDlevels.xsb",
+      "sha256": "c7507739ab5b193066079e7d7b7e438c61bbe784d787c66acd930f7474999c2b",
+      "bytes": 7145
+    },
+    {
+      "name": "Jean-PierreKent.xsb",
+      "sha256": "af5dc53ff9476a984232a80585805a527765ece0cf6285c1f39573220e0f84c3",
+      "bytes": 34908
+    },
+    {
+      "name": "Joke.xsb",
+      "sha256": "719963cc0aa5700ecec5e2e84090dca55d7138bb47eb956e2bf640d84fcc2153",
+      "bytes": 3013
+    },
+    {
+      "name": "KEASCollection.xsb",
+      "sha256": "455ee5f6541b455c63b89531cbb0c54d34cb2d043039886f78bd5dfb32ca7760",
+      "bytes": 35087
+    },
+    {
+      "name": "Kalle1.xsb",
+      "sha256": "efa314a0e6968121c082c216cea493ceacfdbb3edcc5d898c9692ff36553778b",
+      "bytes": 28400
+    },
+    {
+      "name": "KenyamSetA.xsb",
+      "sha256": "b41a9ae0e09c42d4d7abaea949a67a2edb2c1ab1110b135d127a5dc372dd53e4",
+      "bytes": 6354
+    },
+    {
+      "name": "Kevin01.xsb",
+      "sha256": "c0b06da4057d76f19ad2d4ffbd2fd18610d7fe3daa7bf8b74c13cbdff76dc3fc",
+      "bytes": 45579
+    },
+    {
+      "name": "Kevin02.xsb",
+      "sha256": "2e5e714525b9e400814e1360c0c7321427143e20a4551c341da03fb9b47242a0",
+      "bytes": 40585
+    },
+    {
+      "name": "Kevin03.xsb",
+      "sha256": "1519b6d3bf619ca1147da203ffe444fc608f5dc88525a6de9becec6d336c2ded",
+      "bytes": 34292
+    },
+    {
+      "name": "Kevin04.xsb",
+      "sha256": "ef591c086e9d8a11d0816ff5f53f8068f0ff50b3bb763d357f568ad14d6df660",
+      "bytes": 23639
+    },
+    {
+      "name": "Kevin05.xsb",
+      "sha256": "62a06f973be7f929d4d6b57458df67b801adff74af737a5d3cc50605bee0edac",
+      "bytes": 27031
+    },
+    {
+      "name": "Kevin06.xsb",
+      "sha256": "cbaa2a995c4c1014415364f5afc561b06d03eae3b915c1a31fa6c265f642a2d9",
+      "bytes": 24852
+    },
+    {
+      "name": "Kevin07.xsb",
+      "sha256": "d738c832850ad4de7591c15674f2c53be4968ed6b20a653765d4959418f1da12",
+      "bytes": 19335
+    },
+    {
+      "name": "Kevin08.xsb",
+      "sha256": "5f2bf0e62c7701f756e82932e77c0d0fdd7cc28b9c1bb28e296f2a9d0099d841",
+      "bytes": 16170
+    },
+    {
+      "name": "Kevin09.xsb",
+      "sha256": "d861ef52ac04875c4c7be48b18c78ab2eb6fda88f57ee2370a218692b4c4094d",
+      "bytes": 16358
+    },
+    {
+      "name": "Kevin10.xsb",
+      "sha256": "aca6dac57a26696bc2308d436099c2f7cb4719ac8888db648029e73119889f81",
+      "bytes": 19460
+    },
+    {
+      "name": "Kevin11.xsb",
+      "sha256": "05a6b4e9c1289f1ec12b68a63ffe2d114954a473bdc42dfcf0d7c707d25e6713",
+      "bytes": 15101
+    },
+    {
+      "name": "Kevin12.xsb",
+      "sha256": "89df334650e8783d2c4b6d126d539f769aa11213d81aa4d6fdf9425dc2466ddb",
+      "bytes": 16816
+    },
+    {
+      "name": "Kevin13.xsb",
+      "sha256": "9359ae8a0d74439da8ec27806290022430e50c78cfd519bd65c4474eb4257553",
+      "bytes": 12646
+    },
+    {
+      "name": "Kevin14.xsb",
+      "sha256": "0a53e26ea31ea5af83173c1b79af90bf458dfa82b3dda6a36f001265c6cd7593",
+      "bytes": 12895
+    },
+    {
+      "name": "Kevin15.xsb",
+      "sha256": "43f90f74962ea7ea92746ac3e0ac0cb6fcca619521b29730a94ee7a53b507ee2",
+      "bytes": 13948
+    },
+    {
+      "name": "Kevin16.xsb",
+      "sha256": "c2ae9dd264a26f5bf2d278b4b172e412a62bc59a444400a15aa23dea7510e215",
+      "bytes": 13003
+    },
+    {
+      "name": "Kevin17.xsb",
+      "sha256": "3649c61a8c8c56562ee3cdd021b2f57dee41b3121804c45a3bfe80a112a98f66",
+      "bytes": 13219
+    },
+    {
+      "name": "Kevin18.xsb",
+      "sha256": "36008b9e1a7eb75f761965e1271dc073272426317b866a785e37d0c9e02b05ba",
+      "bytes": 17899
+    },
+    {
+      "name": "Kevin19.xsb",
+      "sha256": "3028bfe5a0d4cc9e42b09bf800a2372acaa4280a09e0924417855a25199cdb29",
+      "bytes": 12888
+    },
+    {
+      "name": "Kevin20.xsb",
+      "sha256": "6cbd3502ad3abb3883b8913bc6d2ab86409b17156e5f4d16343efa06cf8fb2eb",
+      "bytes": 14565
+    },
+    {
+      "name": "Kevin21.xsb",
+      "sha256": "5b23167829b3fce2dd20c837514ee4ce178cc3160dbf71ab1552649fc6b517af",
+      "bytes": 7443
+    },
+    {
+      "name": "KevinB.ReillyArranged.xsb",
+      "sha256": "a7b2c6ea733713857315db28cc39b2c9c4297d6d2d73900c29d8e6cc9423f587",
+      "bytes": 48164
+    },
+    {
+      "name": "Kisser.xsb",
+      "sha256": "c0035bc8b61cb71e91b937451e58cdbb42643ab55fa9e10a407927a35faf682a",
+      "bytes": 3060
+    },
+    {
+      "name": "KobusTheroncollection.xsb",
+      "sha256": "be84bd1bea689d67bbf7e45359ae843d916a1b9327b4db25f8a16afdaab95f35",
+      "bytes": 116500
+    },
+    {
+      "name": "Kokoban.xsb",
+      "sha256": "0787c59f428e78db952335e5d9dd6377c1b27c45c44d8e6052a11ffbb1cff081",
+      "bytes": 15414
+    },
+    {
+      "name": "Kos.xsb",
+      "sha256": "75eed7fec97ef230fa3ca0ddf5303e3293bd44c1bc564c40fc5f0e42009bd26f",
+      "bytes": 5136
+    },
+    {
+      "name": "KurtNittel1.xsb",
+      "sha256": "42af042792ed2da2f8ced18beee89b6d1fdb7a583fbc2b579f94048661538821",
+      "bytes": 41252
+    },
+    {
+      "name": "KurtNittel2.xsb",
+      "sha256": "c2b0d8901a08a40c74f82916ed6d6216b52967c2041e5543145f219509c3b4b9",
+      "bytes": 39401
+    },
+    {
+      "name": "LaGolondrina01.xsb",
+      "sha256": "ea36d595fad188180d8cd7f40a32341cd08506f6f8f0bb244239ff6fcbac6c40",
+      "bytes": 19987
+    },
+    {
+      "name": "LaizhufuandLZYArranged.xsb",
+      "sha256": "9e2c54529bec1c94300f8a5916d73f5dcda626f4b36e2422882293c1df57e798",
+      "bytes": 42169
+    },
+    {
+      "name": "LearningSokoban.xsb",
+      "sha256": "4c8bcc4fb763d062166f97e9f918c38e2e5e6941f89994fc807ff9ceeecfffda",
+      "bytes": 20133
+    },
+    {
+      "name": "LexicalCatalysts.xsb",
+      "sha256": "6a886e5d9c769bdbfd2ce9edc87d3acee5fe4a2399593c4e92ef3c4ad3e7ba43",
+      "bytes": 1272
+    },
+    {
+      "name": "LiJinYouCollection.xsb",
+      "sha256": "919c47c1cb2cce4a27d9785921f365ecc8c11328876ac94b22d2154c761f85f7",
+      "bytes": 45573
+    },
+    {
+      "name": "Lined.xsb",
+      "sha256": "ecab1a5be9f7cd817a19e8b25edfae6652d8f4c3ef2210f99ca423ae9d8df524",
+      "bytes": 4016
+    },
+    {
+      "name": "Loma.xsb",
+      "sha256": "34c83bde586dcfd7320d7e48f1f99fadc80e9f28bc3b9ca544b8b9f03823469a",
+      "bytes": 10314
+    },
+    {
+      "name": "Longevity.xsb",
+      "sha256": "d388a8b25502a4958e3d43b24b625c9fe55c842989ccea91d26e3e0750540659",
+      "bytes": 52895
+    },
+    {
+      "name": "MF8SokobanCompetition.xsb",
+      "sha256": "85828a649c764aa33bbaa30ed80820960a9977466bc74d963ed6f670261991dc",
+      "bytes": 10784
+    },
+    {
+      "name": "MacTommyinventions.xsb",
+      "sha256": "6cd07125041d6b85dad9ec3187cee91718eb49cb187f1bef216e10292e49a493",
+      "bytes": 20524
+    },
+    {
+      "name": "MagicPearls.xsb",
+      "sha256": "cd9d0ff7719b2bc41a0c8037bb419f6d6231cba117a6eca6bf544b8d549ed660",
+      "bytes": 25936
+    },
+    {
+      "name": "Mango.xsb",
+      "sha256": "4ec9b14a191818ed910b5156e5c0843111a6deaedf7359ca722178d35f62c7eb",
+      "bytes": 68388
+    },
+    {
+      "name": "ManyBoxes.xsb",
+      "sha256": "d78af72da4f8c52d0ce8412411443ef08151467140c4ed1eb438060b104e2394",
+      "bytes": 18521
+    },
+    {
+      "name": "MapsAfterAll.xsb",
+      "sha256": "a548a28ff9c2146f11c31d5ed5818d7a27cdee37a4876718fb62151d5dc74ff8",
+      "bytes": 19261
+    },
+    {
+      "name": "MarcusPalstra.xsb",
+      "sha256": "2b3b39513a25a221bd0cf99dc87cddcc0496e9f0da0aa4c34ef9add546e30158",
+      "bytes": 15203
+    },
+    {
+      "name": "MarioBonenfantcollection.xsb",
+      "sha256": "cac177a6b262e63b8446bc99f237bd44ed1a992bdccf2e396c18971b56d00f10",
+      "bytes": 10385
+    },
+    {
+      "name": "Mariposa.xsb",
+      "sha256": "656e5af8ced324a73be4fd7df016e13ceb9b141eac3d1fdb0314821c56dd1ab8",
+      "bytes": 14091
+    },
+    {
+      "name": "MarkoDzekic.xsb",
+      "sha256": "cf04f59c826379616b72f515e9e39e0099a208879116978d689d3cbb3392f6fe",
+      "bytes": 21617
+    },
+    {
+      "name": "MasSasquatch.xsb",
+      "sha256": "96ecd54a3175f457add303d2400e75f935e95ca2e71c8b6acd3f2b894a7cff27",
+      "bytes": 50814
+    },
+    {
+      "name": "MassRemodel.xsb",
+      "sha256": "838fc890dc2b1dd83bf1007b0121f828627bdc48e3ac84cdc2c0ebea916399c7",
+      "bytes": 842121
+    },
+    {
+      "name": "MasterHead.xsb",
+      "sha256": "84f0b208d6b9eda62dc28f4dec5c76b84fddab9c94e90d0a75424b7a635c357a",
+      "bytes": 65645
+    },
+    {
+      "name": "Mastervip.xsb",
+      "sha256": "09cce04f990b98c894ab141155815d1bbe206697da57c3005ad9e9a43f146cd5",
+      "bytes": 87137
+    },
+    {
+      "name": "Maximum100,000moves.xsb",
+      "sha256": "f4a0531e0bc80480406a7d8e7a59f746b081048d3512c9c301dcecfd8a95fb57",
+      "bytes": 86636
+    },
+    {
+      "name": "MicroCosmos.xsb",
+      "sha256": "0434a21632ee3abc7e488ef95719ac0886fdf2f7a36d82c8239d2a49cffa24f0",
+      "bytes": 8578
+    },
+    {
+      "name": "Microban.xsb",
+      "sha256": "9e316206d1edab5465bbc4779aaaa87c640d8b0d3e6e5f4156dee02fdd74c302",
+      "bytes": 32392
+    },
+    {
+      "name": "Microban01Arranged.xsb",
+      "sha256": "4d8a91650c973a6d6e62fa81c6a7279a0e1f823cdf22d083a21b37dfa152b0e8",
+      "bytes": 4642
+    },
+    {
+      "name": "Microban02Arranged.xsb",
+      "sha256": "34f7c3c47d33a6f3cfdb2892a4fce6afda4969a9a0a0e094fb9a7599213fb6d2",
+      "bytes": 3860
+    },
+    {
+      "name": "MicrobanII.xsb",
+      "sha256": "2f8a2d86cf7824ed820a5e73e2a14a90e9f6b4aec0525a895d1c9e7ebfbe9694",
+      "bytes": 37012
+    },
+    {
+      "name": "MicrobanIII.xsb",
+      "sha256": "14a7426eb39412cd931d74857ee7ca7bad0d986289517088480c3e8d80df01a7",
+      "bytes": 27315
+    },
+    {
+      "name": "MicrobanIV.xsb",
+      "sha256": "abdd53273776f15dcfdc73dc94d435657f3e0829bc4ae2b0e2dfebeef3be1559",
+      "bytes": 29142
+    },
+    {
+      "name": "Mill.xsb",
+      "sha256": "ded09edfe4e9e0caee0b6c69fb0adc5f918628ad9fa1913b03df61f96ca41132",
+      "bytes": 1016
+    },
+    {
+      "name": "MillRemodel.xsb",
+      "sha256": "dc71ab163da9a987940ebc1c5ae28b4b89771f7cc3dfeae0eeb00322bc0e8d52",
+      "bytes": 8509
+    },
+    {
+      "name": "MiniCosmos.xsb",
+      "sha256": "1f781ca3c382c7404e20554952cb4712a3795948bd730175393529090bec746d",
+      "bytes": 6842
+    },
+    {
+      "name": "Mitija.xsb",
+      "sha256": "b9e9abc86123de29abb9f46a674cbcc11b68264cebfd5cb4887cf9eda05fae25",
+      "bytes": 25185
+    },
+    {
+      "name": "Mitija1.xsb",
+      "sha256": "d9a72c3a60b2ae7ac909591a346520ebf4ff53e5ad1db482970bbc3273ca0311",
+      "bytes": 27987
+    },
+    {
+      "name": "Mitija2.xsb",
+      "sha256": "5987d158e12c6e1ac08ae980b40c70ac45d1d0eb08befa35a0b4f7447750f8de",
+      "bytes": 43511
+    },
+    {
+      "name": "Mitija3.xsb",
+      "sha256": "365ccfa82e0748bed4bf8a15982ae7840502137c2412e6d36153c7e5b2f7bb5d",
+      "bytes": 9658
+    },
+    {
+      "name": "Mitija4.xsb",
+      "sha256": "f883e5595cd8ae47708c2180813a6e327d62cdbf36af73fc867540377064a769",
+      "bytes": 23795
+    },
+    {
+      "name": "Monde.xsb",
+      "sha256": "033c171700c1943aeea32f903033521aea63533a2489981242540f16219251c5",
+      "bytes": 108518
+    },
+    {
+      "name": "MonryCollection.xsb",
+      "sha256": "818401a436553c97fdb66cdf5a7fad6d100d36ac5f35f849c8c664ef8f2df44e",
+      "bytes": 68541
+    },
+    {
+      "name": "MonryandPandaArranged.xsb",
+      "sha256": "7da026cb3e0eecd75afc0e2477338f8458cf5fb60c0e4cf1df0f05498cc30137",
+      "bytes": 52835
+    },
+    {
+      "name": "MonsterSokoban.xsb",
+      "sha256": "8c90f39a63a28878e8ce5e7ed10f9513e9b0de67cd300f63b20851d20867eb95",
+      "bytes": 12023
+    },
+    {
+      "name": "MoreBugscollections.xsb",
+      "sha256": "434683561853150d3e6891052c00d50dec39e935949d6dbf25db9ead2249a97b",
+      "bytes": 172100
+    },
+    {
+      "name": "MoreMagicPearls.xsb",
+      "sha256": "e20039e696522bb21f5bb0d0a1069454edb317c31e7c01c3680cf8393a941f10",
+      "bytes": 3365
+    },
+    {
+      "name": "Mulholland2.xsb",
+      "sha256": "c25dc07fd60f2650ab1c7d6c1330b1a4fa86e0604e924b29ce93facd209b67e1",
+      "bytes": 8463
+    },
+    {
+      "name": "MulhollandD.xsb",
+      "sha256": "e03714c6579695f13bd981f65fe1547413330466aa452f288cb0dcfbb15e9210",
+      "bytes": 7461
+    },
+    {
+      "name": "Myriocosmos.xsb",
+      "sha256": "aa26cb3edf0bcc1a9cfa78fc511cb562d1747e9cc75e35a4d1689253ac792957",
+      "bytes": 4159
+    },
+    {
+      "name": "NaboCosmos.xsb",
+      "sha256": "5f87680d8c5218bd2cf596caad5808f6709e80a988cbcca9ce780e45dc9827eb",
+      "bytes": 9927
+    },
+    {
+      "name": "Nakamiya.xsb",
+      "sha256": "89bd605ebb08c16cad1a4e2c719c927a00132abb7cc25e2350b72caff7417969",
+      "bytes": 855
+    },
+    {
+      "name": "NakamiyaJoy.xsb",
+      "sha256": "94854adeae720527d687f90a0920e6d7455911a3377f6a9e5c22cf9dc85481df",
+      "bytes": 1021
+    },
+    {
+      "name": "NakamiyaLimit.xsb",
+      "sha256": "96913b1fc468bf18a16c52efe6c13a4293e2f3baabd1ce35e86ff502a2a2c588",
+      "bytes": 793
+    },
+    {
+      "name": "NakamiyaPractice.xsb",
+      "sha256": "19013311712ec95ca50c1e99b354d6c1e962c92ec87cb00a9037b19c6dc5d94f",
+      "bytes": 1338
+    },
+    {
+      "name": "Namo.xsb",
+      "sha256": "6ca9e6d5d74bd0c02971276fb1ee944e6c9df059bb85aa32c25a88d0325c09fb",
+      "bytes": 22663
+    },
+    {
+      "name": "NewYear.xsb",
+      "sha256": "e698d0414d19289b1ef1246957c0d785cc3ee2ff55fdd3ba75558b5b4bf2afca",
+      "bytes": 35743
+    },
+    {
+      "name": "Novoban.xsb",
+      "sha256": "c92ee66c6feb55701bbb7665fb22e952bef9f1b07712a1ae0ea00429056316e9",
+      "bytes": 8551
+    },
+    {
+      "name": "Numbers.xsb",
+      "sha256": "78feb44316f749f8ed3880e3eae20fdac27a96bb0a595b746109ec4127cdb5d6",
+      "bytes": 2201
+    },
+    {
+      "name": "NumbersbyDrFogh.xsb",
+      "sha256": "b3bf23336e6901f9e97107879b014ee08166b84e95e62e0704265b0b3e4ee622",
+      "bytes": 2817
+    },
+    {
+      "name": "Original&Extra.xsb",
+      "sha256": "500c1a81523780a5a17c62379a5f8a34c2ab8560056d3deddf3f0af69f9005e4",
+      "bytes": 76007
+    },
+    {
+      "name": "Original01.xsb",
+      "sha256": "155e895bb1979870fe7e2ef7c542586c00471f850585e4128c1fd2bbf809fb82",
+      "bytes": 19702
+    },
+    {
+      "name": "Original02.xsb",
+      "sha256": "a4b4f26564c1cbad8ac419cae74edb69b5d75384530684d06915fcfc3a2e6bbd",
+      "bytes": 11381
+    },
+    {
+      "name": "Original3.xsb",
+      "sha256": "9328707d28b015cc7acc52a8deff41af172abdf3e4256e06b89c79c20e0dbdb0",
+      "bytes": 18733
+    },
+    {
+      "name": "Original51-90remodeled.xsb",
+      "sha256": "2b4b6e0df04ded2c208870c6228c6f18c0320c61ae00a678d57083c44a555b09",
+      "bytes": 70246
+    },
+    {
+      "name": "OriginalExtraSharpen.xsb",
+      "sha256": "4bfbb3f33c3d467a38e6ed878b4013413d52d629dc1e377fff01b7907884daa2",
+      "bytes": 15718
+    },
+    {
+      "name": "Orimaze-variations.xsb",
+      "sha256": "9420792a2b63d82c4f4baeacaaf6debbe998f21beb81caa7711a06871e6a196f",
+      "bytes": 6086
+    },
+    {
+      "name": "Orimaze.xsb",
+      "sha256": "c6b64525b5f8c46342aec108b8231407ec3eafd6f8c5dbc4f99e4daa1a5cf58e",
+      "bytes": 2430
+    },
+    {
+      "name": "Orimaze2.xsb",
+      "sha256": "fd17800cfcf9935e8001c66e65edce9844c724538836e400806a95804f23742c",
+      "bytes": 2214
+    },
+    {
+      "name": "Pacov.xsb",
+      "sha256": "8db59a05068ec44179a9bb2f95eab98a520c57a641b2034cef093e6b9a47074a",
+      "bytes": 26795
+    },
+    {
+      "name": "Park.xsb",
+      "sha256": "d5ab991d335bbecf8b6262c009bd643b00793eceec05392bbf2761dc20a51522",
+      "bytes": 6735
+    },
+    {
+      "name": "PassingBy.xsb",
+      "sha256": "425f761cab4be8ea901caa7cdc30f557c01348acb7a5ef07b421b9a3384e5651",
+      "bytes": 2355
+    },
+    {
+      "name": "PassionFruit.xsb",
+      "sha256": "a50b1b70f48d2efec13240fc1d30342862784375c6ae1369a0bdc437f3555895",
+      "bytes": 263552
+    },
+    {
+      "name": "Patera.xsb",
+      "sha256": "3026d8da1d3bc1838aec32e681743ea761c50e76b0375497cea007c9e2128b4a",
+      "bytes": 4201
+    },
+    {
+      "name": "Paulje.xsb",
+      "sha256": "e30089c8d387dbd461e079ad80fa43ac748b7f625c59422fbbef0989a57a007f",
+      "bytes": 15127
+    },
+    {
+      "name": "Payback01.xsb",
+      "sha256": "ebd77b3a46c4206f2ad631267849a4e12b91a228ce87dae1d81406772c1ce9dd",
+      "bytes": 50740
+    },
+    {
+      "name": "Payback02.xsb",
+      "sha256": "416b8eb1498d6e854fe0366197cb3f6e6eb70903331df6ffe2d874f0c83f8a8a",
+      "bytes": 50777
+    },
+    {
+      "name": "Payback03.xsb",
+      "sha256": "e6bc8c95494dc473f525c5393ef29c96596c7c7738f2b9b97527a3bb3e9f7f78",
+      "bytes": 47631
+    },
+    {
+      "name": "Payback04.xsb",
+      "sha256": "5baf5498306beb696b9b8d24beafae5b5ffb2941f7e06daeb4317764eef111cc",
+      "bytes": 50657
+    },
+    {
+      "name": "Payback05.xsb",
+      "sha256": "5fc8ff9e5531e1c8c90ec7fc478861a5e87cd13cdd5b34ed40aaa225bbd51736",
+      "bytes": 54727
+    },
+    {
+      "name": "Payback06.xsb",
+      "sha256": "e8d8d22a1251dca8d4b6ecbeffbc68e3ea80d2e0c8bb5e4d7d3ac1d039b388ca",
+      "bytes": 52261
+    },
+    {
+      "name": "Payback07.xsb",
+      "sha256": "ff1c1312e1e6abf9307c388c3f1d3dc0cd3dc0ea63f61854d5a5cffd6c8916f8",
+      "bytes": 49421
+    },
+    {
+      "name": "Payback08.xsb",
+      "sha256": "f0f21dcbaa5e7470b6b7ef49a35008c6110b0250fcb3f42336133fc53dda262a",
+      "bytes": 51964
+    },
+    {
+      "name": "Payback09.xsb",
+      "sha256": "568c402c7fa1d38ded46ac8b712a69fae27aa090c1972b214436977fa54ad1e1",
+      "bytes": 49825
+    },
+    {
+      "name": "Payback10.xsb",
+      "sha256": "78289c3147165f43ca29e266e966bcb3f29621336c99ec7ece1deba55703c4ea",
+      "bytes": 53683
+    },
+    {
+      "name": "Perfect.xsb",
+      "sha256": "9a7d32bccf6ce1e716596dc1c77f1b18c63657afceec60dbbc79e051f0bbb744",
+      "bytes": 140871
+    },
+    {
+      "name": "Petitesse.xsb",
+      "sha256": "fc51b33f8c20409516e5fa92ed7b0a2d34fc07c194ab24b44cbd6fdf81ddf744",
+      "bytes": 2002
+    },
+    {
+      "name": "PicoCosmos.xsb",
+      "sha256": "689f70a56d7ad675cb97cf7ccd413c74864b0e7bff53747e1d7ce63d3ee0c039",
+      "bytes": 7567
+    },
+    {
+      "name": "Picolevels.xsb",
+      "sha256": "08d325226031a4fa8faa658f161e4dae0aa163917c4f5aa915461d9df61860b5",
+      "bytes": 5694
+    },
+    {
+      "name": "Piramida.xsb",
+      "sha256": "7eaaed931c6f86aed2e9da31d905cddb4f60de71893e81ffbcfc808d36e3b93e",
+      "bytes": 9934
+    },
+    {
+      "name": "Podrinje.xsb",
+      "sha256": "8308497e6c5f835a68e7a1b677acd2a9451a9b0194f7d8bba1061648662cd823",
+      "bytes": 10178
+    },
+    {
+      "name": "Puzzle.xsb",
+      "sha256": "45a6520b004b39f0522d92e6ff51f372b68f6f0b1d0e3813dc0dbb88ba52ff61",
+      "bytes": 25985
+    },
+    {
+      "name": "Quagmire.xsb",
+      "sha256": "0de8931076a4f143bda704520f651c4ec3786bbeb036e761567c65bbdc26ba57",
+      "bytes": 6458
+    },
+    {
+      "name": "Quagmire2.xsb",
+      "sha256": "b6203833deeb4ffe81186101da901c722bc9794c7c70df3e2467c653a2a875be",
+      "bytes": 6622
+    },
+    {
+      "name": "Quagmire3.xsb",
+      "sha256": "87e97e0af1b94ddfe14ceb4888f1b1144071a0922c246b23f95dd92c5bcd3b58",
+      "bytes": 16229
+    },
+    {
+      "name": "Randoms.xsb",
+      "sha256": "14e0a1bd59b6478d53260a120742290b8e5dc1ea096f73979425f1ba4dd83d41",
+      "bytes": 14883
+    },
+    {
+      "name": "Rdlom.xsb",
+      "sha256": "506ec972a18132118ed6863e5b3f2b04c3335152c90bd8122b9ca506fda19888",
+      "bytes": 22816
+    },
+    {
+      "name": "Rebus1.xsb",
+      "sha256": "81cb37cf09bbf1584ceb099ebb47bd115b7616e08ead49a9248f966e01656608",
+      "bytes": 6435
+    },
+    {
+      "name": "Rectangled.xsb",
+      "sha256": "5f9ff488e6cf0654b084855d6010dbaac8c179008d1f7ce16a36f59a95f209d6",
+      "bytes": 1062
+    },
+    {
+      "name": "RedStar.xsb",
+      "sha256": "8bd0bcb1bf2bc6db86743e12914e73f9605ff3cc3aba5fa7b9101b065483a9e9",
+      "bytes": 4919
+    },
+    {
+      "name": "RemodelClub.xsb",
+      "sha256": "23804133420295aa6c97ed8e71ceabb6fe8c81d26af1fe1ee1e2e7991b41a5c2",
+      "bytes": 26524
+    },
+    {
+      "name": "Remodeling.xsb",
+      "sha256": "9f7d70c1b97ca44daefadce0c352cb32496a5913ca13aa22ad55359c86337751",
+      "bytes": 16349
+    },
+    {
+      "name": "Revenge.xsb",
+      "sha256": "3e55e858bc8c46fe4371c9b7c65b95736fc3583a75e9f33fc9a87327431ec5bf",
+      "bytes": 229446
+    },
+    {
+      "name": "Revenge13.xsb",
+      "sha256": "c511ad52c0760994fc4d276848d2a8b54003c59d02015109dac8f6bc156ab724",
+      "bytes": 22107
+    },
+    {
+      "name": "Revenge14.xsb",
+      "sha256": "8c8aa65db12bd4270bfa1e533d42c3fccf0ea9002dd542a4462fd580cf2d5a53",
+      "bytes": 21521
+    },
+    {
+      "name": "Revenge15.xsb",
+      "sha256": "5bdf8f022d685557c4f7460b981a3a427d7cf4f50b4ed6b2aa490950d45316f5",
+      "bytes": 18798
+    },
+    {
+      "name": "Revenge16.xsb",
+      "sha256": "d08cda37b013afa8de16379a5864a151723650197475c3d066da373f3dcbdb33",
+      "bytes": 21229
+    },
+    {
+      "name": "Revenge17.xsb",
+      "sha256": "5bf54d939afadafd93fae7ea2a44af890362391de42d69408dc8c216fd8b4913",
+      "bytes": 26220
+    },
+    {
+      "name": "Revenge18.xsb",
+      "sha256": "a63f83820276d5d7e6f1a4b6c6ffcc23b2ab4d721b735caa8523d5acdf4c309f",
+      "bytes": 28169
+    },
+    {
+      "name": "Revenge19.xsb",
+      "sha256": "daaa40f198e0a8737eb257f51f4cec2e8cfd3d923042753190f953d7703e352c",
+      "bytes": 18311
+    },
+    {
+      "name": "Revenge20.xsb",
+      "sha256": "c099c20d277365894ee5d7635fe3e0c9e30de844c651c11db5f84e12b6dd629b",
+      "bytes": 10405
+    },
+    {
+      "name": "Revenge21.xsb",
+      "sha256": "e0976971b7f5f5ceabb6f535d037cc59d7fc0e87604f8932c3694691355d4e61",
+      "bytes": 11027
+    },
+    {
+      "name": "Revenge22.xsb",
+      "sha256": "1ad9eca0843d69d227e1ce9d31e6398e0c0621a81a383d69ebaafc353274fe7b",
+      "bytes": 13031
+    },
+    {
+      "name": "Revenge23.xsb",
+      "sha256": "96c2baca94069cbf32712371a7cff41383f7a53db688d99153083558ab0b49fd",
+      "bytes": 8261
+    },
+    {
+      "name": "Revenge24.xsb",
+      "sha256": "6a8a8071d5616bb529e86c7d883009c3c26573ec33f0af574f5c48bdd9f97f8d",
+      "bytes": 5231
+    },
+    {
+      "name": "Revenge25.xsb",
+      "sha256": "75bf7a3e47eac8ed490b996b359f9f2e3cabcf6bdd31aaf0afa108d51c90afde",
+      "bytes": 5723
+    },
+    {
+      "name": "Revenge26.xsb",
+      "sha256": "d2681c039104fd4adb884f5fd34dc7c0c2730af7c96ffb4915478d4cd66d1756",
+      "bytes": 5429
+    },
+    {
+      "name": "Revenge27.xsb",
+      "sha256": "ed26e3075c7969851b7cdac239b6ec961310fc3283410756fb9a393af8d1ea48",
+      "bytes": 6149
+    },
+    {
+      "name": "Revenge28.xsb",
+      "sha256": "a1d59612d278e8a91a9357fe15629a994edcde16afaa5ccff95420e20509690f",
+      "bytes": 5773
+    },
+    {
+      "name": "Revenge29.xsb",
+      "sha256": "d08f75e366ae4e995e527ae8b69b3ee0fa3e3a604061dafa94def52de7443016",
+      "bytes": 6042
+    },
+    {
+      "name": "Revenge30.xsb",
+      "sha256": "a7092090834c0aa9b6923a9f4c3895ad5bbb40827010b42081f9a1fab4faf761",
+      "bytes": 6299
+    },
+    {
+      "name": "Revenge31.xsb",
+      "sha256": "fcabaaad1e2f3856badebd560d6dbf165116c7b46dac49dc5c10a0a2d65e9737",
+      "bytes": 6116
+    },
+    {
+      "name": "Revenge32.xsb",
+      "sha256": "cb694dd726913d0b25fbc8721585b8e6112bc62b6949328e00d7199f688ca27a",
+      "bytes": 6867
+    },
+    {
+      "name": "Revenge33.xsb",
+      "sha256": "3de0e71b9c01c61303f41ee6df3b6ea18287994f993cef970546fd3cff27c8f9",
+      "bytes": 6116
+    },
+    {
+      "name": "Revenge34.xsb",
+      "sha256": "0f0c33819a524a84e555da9a8afc8c37549f9345ff960fcf5176959c51a5e0c9",
+      "bytes": 9438
+    },
+    {
+      "name": "Revenge35.xsb",
+      "sha256": "7f5692a22d486431038f8554363680c08b1097fa302e1fbb0e7af74e0f9c0111",
+      "bytes": 6809
+    },
+    {
+      "name": "Revenge36.xsb",
+      "sha256": "2b25edad7c9bd3dc728c7ba194dea7f62b524ca7e69cd15e6ee5a5d1a665a99b",
+      "bytes": 18857
+    },
+    {
+      "name": "Revenge37.xsb",
+      "sha256": "679dd0c4007c51ebc30a8543eb1c9920b23d399f49844dcfa930e8331d7e559d",
+      "bytes": 19550
+    },
+    {
+      "name": "Revenge38.xsb",
+      "sha256": "c344eb9b416d33cdbb396f6c963595a13c733897676ee40b8978fc9caa105251",
+      "bytes": 8318
+    },
+    {
+      "name": "Revenge39.xsb",
+      "sha256": "8e0ed7d3292737310455068a41a2d195d4fc7060c92c13411e17232d953f747f",
+      "bytes": 6898
+    },
+    {
+      "name": "RevengeCollection01.xsb",
+      "sha256": "270e65d459e9edcf1068ae8cea5a67d96ea01349e1dfb7f5f8a0fbc7fee7468c",
+      "bytes": 17342
+    },
+    {
+      "name": "RevengeCollection02.xsb",
+      "sha256": "c5b1eed11c30686a33c47fdb092f9b4ca23a94386ee0f2a25ce2c435502174e0",
+      "bytes": 25088
+    },
+    {
+      "name": "RevengeCollection03.xsb",
+      "sha256": "527f30182ea008a42c6b2bf0b56057a00fddbfc92d77b592540e55a83e8c0625",
+      "bytes": 18723
+    },
+    {
+      "name": "RevengeCollection04.xsb",
+      "sha256": "5d7bc4f59f8fffb144980788988d0fa0678dfd141dbac6e84d65f97485c5df47",
+      "bytes": 17180
+    },
+    {
+      "name": "RevengeCollection05.xsb",
+      "sha256": "a07dd31067938cac0636fcfcd15e9607d807a6cb04175972debcebea16d18a0b",
+      "bytes": 12292
+    },
+    {
+      "name": "RevengeCollection06.xsb",
+      "sha256": "3d1af4886fda8e2f111bac5a2f19b2ea6aeb9657cdc679837f202bec38fb6105",
+      "bytes": 13304
+    },
+    {
+      "name": "RevengeCollection07.xsb",
+      "sha256": "b2db32759d2fb2fddc946379eddde6f34e44dbf9ef8f3caec5027cfb16638031",
+      "bytes": 14277
+    },
+    {
+      "name": "RevengeCollection08.xsb",
+      "sha256": "e1082e8844eb0f7be0c2a9205838d6de134b76dc6b6c53400ea329144c64967f",
+      "bytes": 17603
+    },
+    {
+      "name": "RevengeCollection09.xsb",
+      "sha256": "62c82b79843a414d23df6edd821aedfa748b3992c864e636b39d46e6791b1888",
+      "bytes": 17534
+    },
+    {
+      "name": "RevengeCollection10.xsb",
+      "sha256": "b3f08656beabe8482e27f5592c673c7260038ec098699a24508e71e16cd17cbb",
+      "bytes": 20439
+    },
+    {
+      "name": "RevengeCollection11.xsb",
+      "sha256": "9615d72a2c7ea007a5625f7b30512b9ea01f6580bb1ea220887bf4e618422700",
+      "bytes": 8282
+    },
+    {
+      "name": "RevengeCollection12.xsb",
+      "sha256": "466f850b19aa89dcf5886179aa2308c63227a432816a236cfe14316580cf250f",
+      "bytes": 6337
+    },
+    {
+      "name": "RichardWestonCollection.xsb",
+      "sha256": "def568103124e5ddcbcebd51c930dd32de11d08627faaee4df92e7e46c668f62",
+      "bytes": 3525
+    },
+    {
+      "name": "Rikyman.xsb",
+      "sha256": "265b876c825d08f5cdc4fd6b71769df8c61e948173b3144f2b9c3f9c89d41c39",
+      "bytes": 37689
+    },
+    {
+      "name": "RogerDelaporte.xsb",
+      "sha256": "18d40a5a6cb8f7324e40e0d45cde36ffd33dc702ea0a294f0d9301f941e08274",
+      "bytes": 24830
+    },
+    {
+      "name": "SBMendonca(Livres).xsb",
+      "sha256": "961b47c1021b365e4de751b8b483b71ce13e0aef89a379ffe1acaf9d6781a736",
+      "bytes": 21500
+    },
+    {
+      "name": "SBMendonca(Modifications).xsb",
+      "sha256": "44249fd8800e50013922657bbfeca80be72bfea2c06a15c6c3026636d1706ef8",
+      "bytes": 205217
+    },
+    {
+      "name": "SBMendonca(Remodeled).xsb",
+      "sha256": "43edbd2b60b59eb2bf752e114efc5103fabaf7511749f221240f1d417b5dc984",
+      "bytes": 28164
+    },
+    {
+      "name": "SBMendonca01.xsb",
+      "sha256": "3ec13b0c80f8db1cf51382c507049cd602eb6286a729fc5715fe62949ae1f6ca",
+      "bytes": 115022
+    },
+    {
+      "name": "SBMendonca02.xsb",
+      "sha256": "1d3d4d2daeabd18d3fda4eed6177ea0a0b020390549c47d306f08ba8b1ab137d",
+      "bytes": 18072
+    },
+    {
+      "name": "SBMendonca03.xsb",
+      "sha256": "30f105f6124f541341793d97549aa03a05998f64a5f64fa529299142e3fff906",
+      "bytes": 49676
+    },
+    {
+      "name": "SBMendonca04.xsb",
+      "sha256": "c23b0cbfb06f0b01c5da50510a21dc5433ba5048a2614748337be7b908302ee8",
+      "bytes": 34178
+    },
+    {
+      "name": "SBMendonca05.xsb",
+      "sha256": "fc0da8f981ff12a6cd7aef7b0a0d4a649ddd7cc8a84f91ff1f3670afa8654fbe",
+      "bytes": 50833
+    },
+    {
+      "name": "SBMendonca06.xsb",
+      "sha256": "8754bd19212e8321705dd29242aef1247668205cdf0617684adf8807a5a43f98",
+      "bytes": 118934
+    },
+    {
+      "name": "SOKO-BONUS.xsb",
+      "sha256": "83f09a96f1d05e25e0bd4b5d4cc7541e98e3b2921858ad9a78d29f5a71fd1098",
+      "bytes": 166
+    },
+    {
+      "name": "Saquarema.xsb",
+      "sha256": "d3d181a5c37e6588aa291f964fc399a1c9a2e2c920e286e3311bc827e7469c03",
+      "bytes": 19518
+    },
+    {
+      "name": "Sasquatch.xsb",
+      "sha256": "c206a75620f032bffb029c29d643562ae4df3ffa93f095b6fabdb6ebefd6f453",
+      "bytes": 43041
+    },
+    {
+      "name": "Sasquatch01Arranged.xsb",
+      "sha256": "cc091083bc8daf6ba80360a060eed2c74b1d3fe1efb76c47dd3c1b649b91a8fc",
+      "bytes": 15020
+    },
+    {
+      "name": "Sasquatch02Arranged.xsb",
+      "sha256": "db1e93793d51a8a9ae862c4f2c4181cffe68a3548bb9075bcc76ef49dcfb1d86",
+      "bytes": 19956
+    },
+    {
+      "name": "Sasquatch03Arranged.xsb",
+      "sha256": "f6e53e93964bf82dcc133d36888e6b63fbed1d8715f9f58d9584d5f3dd5256cf",
+      "bytes": 43420
+    },
+    {
+      "name": "Sasquatch04Arranged.xsb",
+      "sha256": "a125a9fcbedaf3d03b7b3f4be6fdce72c2d227fcbfdaf00815442f0ca4916771",
+      "bytes": 15218
+    },
+    {
+      "name": "Sasquatch05Arranged.xsb",
+      "sha256": "53af3df55ff4d93d633a672d1cecfd1c58f325f77967f59be1f9895a367be41e",
+      "bytes": 33304
+    },
+    {
+      "name": "Sasquatch06Arranged.xsb",
+      "sha256": "a7b7aa957645115927b31fcc3ca6a3900ec270e9f4fd31cb375dbdb116f77405",
+      "bytes": 55426
+    },
+    {
+      "name": "Sasquatch07Arranged.xsb",
+      "sha256": "c8adbbed007d92951007467a7bbc76445cbc21e6297bfd1280e4bda1348f6da5",
+      "bytes": 70005
+    },
+    {
+      "name": "SasquatchIII.xsb",
+      "sha256": "6a8fddb23539e44e59beac4c7ec6e211b489f200cc95c703b11bd436e7f915ba",
+      "bytes": 44923
+    },
+    {
+      "name": "SasquatchIV.xsb",
+      "sha256": "b524725fb9250bde96426cdc9ca765fedca67f10b8e72a2e4e223c72e975e7d7",
+      "bytes": 33976
+    },
+    {
+      "name": "SasquatchIX.xsb",
+      "sha256": "d027eb28a5ce9719c4a83fb16ee9441377447a913ec11c85c7a074df654dd136",
+      "bytes": 34857
+    },
+    {
+      "name": "SasquatchV.xsb",
+      "sha256": "3d42c3ba151f21f928947c722b729105d929ae989638ae69fc6755b0c55f95c4",
+      "bytes": 44485
+    },
+    {
+      "name": "SasquatchVI.xsb",
+      "sha256": "607eb72c9ddf1b93e11aba379e83b7e817eca96060292f9017d1a2255145c073",
+      "bytes": 61051
+    },
+    {
+      "name": "SasquatchVII.xsb",
+      "sha256": "e4c2f34897c9c4aacbfb3ecf243189e8bf2364ed3109a00009aeb09edccb2893",
+      "bytes": 27802
+    },
+    {
+      "name": "SasquatchVIII.xsb",
+      "sha256": "cf435bf8fe437374793d2ed812e44c514e07c33505f15552581fd005d61a43f2",
+      "bytes": 71322
+    },
+    {
+      "name": "SasquatchX.xsb",
+      "sha256": "49d93936ed5bec6eacc2a87cdc66d5e4fbf8e0c12578e403e1731bbd27b5b178",
+      "bytes": 32644
+    },
+    {
+      "name": "SasquatchXI.xsb",
+      "sha256": "89690cc48a75ce06750f4f8582dce7a1353761a8d06e3e90832e521e731064fe",
+      "bytes": 18285
+    },
+    {
+      "name": "SasquatchXII.xsb",
+      "sha256": "b04b3c43217742d23d92a98e083e17625dc6c763874586f250d113d93459d91a",
+      "bytes": 14310
+    },
+    {
+      "name": "Scoria.xsb",
+      "sha256": "dfccd7bfbc01bbd4275f379c5a25b8c4b078f1bf324e5f9753308ec5b99c178f",
+      "bytes": 2816
+    },
+    {
+      "name": "Scoria2.xsb",
+      "sha256": "0e317633a2070d531d168e7d8f43ff2f45ed667f4714c4977a34bf51b48600c6",
+      "bytes": 2579
+    },
+    {
+      "name": "Scoria3.xsb",
+      "sha256": "9944e387d47e7d6d4e5d9046d56138b6e1257cc0f99354bc18efe466f002fa8d",
+      "bytes": 2189
+    },
+    {
+      "name": "SecundusgradusadOlympo.xsb",
+      "sha256": "e5358b09257833ba77bd21360ecbe5e423dcdc2db680c14bc39477c45c3c9027",
+      "bytes": 21939
+    },
+    {
+      "name": "Serena1.xsb",
+      "sha256": "3afeacc02b7da8843fef933bbe273de3709f856988a1972558892a41d6f0cbf6",
+      "bytes": 46306
+    },
+    {
+      "name": "Serena2.xsb",
+      "sha256": "6eaa1846ca232bb4126174e90067e57e58f02154184b60d9f4b87f529febadbf",
+      "bytes": 23970
+    },
+    {
+      "name": "Serena3.xsb",
+      "sha256": "503c29462f39b696b81db11a199d9b1b107fa2244550f22cfc900c3602d74fa9",
+      "bytes": 11480
+    },
+    {
+      "name": "Serena4.xsb",
+      "sha256": "10e6f94314dc812c9ad0a926b6cc131aef0e930d0b13231645eb953ce2c82330",
+      "bytes": 24749
+    },
+    {
+      "name": "Serena5.xsb",
+      "sha256": "4416940b1f158c8f1cf5a8dc8104185dbfbc87e03079ab6fb953a8a2ca91bc41",
+      "bytes": 29570
+    },
+    {
+      "name": "Serena6.xsb",
+      "sha256": "8648a39c35902620d74c389e5971f43f5f1e643b246a771f1165257a9c726224",
+      "bytes": 21312
+    },
+    {
+      "name": "Serena7.xsb",
+      "sha256": "a6b03c1bfb1481fac3a2f12704fa259e2a44f4ea02051fa53784f95ff6004bf5",
+      "bytes": 22654
+    },
+    {
+      "name": "Serena8.xsb",
+      "sha256": "dd699b2afc1d4759c1776423e843b2da9b3c2bed1e126c96ad25a24d2530ecde",
+      "bytes": 54932
+    },
+    {
+      "name": "Serena9.xsb",
+      "sha256": "214b54d3e6df33dfc2c34de54e459ff9dee532f1786c24f91904616dbc875e46",
+      "bytes": 70932
+    },
+    {
+      "name": "SergBelyaev1.xsb",
+      "sha256": "9e1438e0ceb702212d667c697c758990fea9d20016abd3ec97d435155d04ff0f",
+      "bytes": 12384
+    },
+    {
+      "name": "SergBelyaev2.xsb",
+      "sha256": "088681b2b6180559f6417804a9f1fff107b787b55388b4eb1d971d8d7f9aac82",
+      "bytes": 10041
+    },
+    {
+      "name": "SergBelyaev3.xsb",
+      "sha256": "fd47840058bc92bf49a2d2a8e9f04b447cacb816c85eb34b506ec4e964202a7a",
+      "bytes": 11206
+    },
+    {
+      "name": "SergBelyaev4.xsb",
+      "sha256": "1dd280a10723ace5ac7f60ea6492fa70f73558e4e3943caa0e31c94dc7e58e91",
+      "bytes": 10614
+    },
+    {
+      "name": "SergBelyaev5.xsb",
+      "sha256": "c6b72af1bf3427d171f90c6f2a03b6030ffe02db5c056b6ac945d3414778af79",
+      "bytes": 11929
+    },
+    {
+      "name": "SergBelyaev6.xsb",
+      "sha256": "ae109bb1b3599f7ab4eee1c5468eb31932393ec81e2a71f5b248ac1604b93b20",
+      "bytes": 4627
+    },
+    {
+      "name": "SharpenCollection.xsb",
+      "sha256": "e8db87ece12c93f69c4fb5633381701c74ed586d65e00b3ff76f19fc14e4be8f",
+      "bytes": 69098
+    },
+    {
+      "name": "Simplecollection.xsb",
+      "sha256": "c378a888de68f2bcc6fc7a33b15677930f9ccc844f581db1003e67255a3d1306",
+      "bytes": 25300
+    },
+    {
+      "name": "Simplistic.xsb",
+      "sha256": "c1035e523bb78b9740db3a62bd171c7648d4b4418005d8d9d007f1ca79868d9e",
+      "bytes": 414
+    },
+    {
+      "name": "Simply.xsb",
+      "sha256": "a7354b1c8b03ed95a54ca1d0746d5ff299f6d47d8e650ac116199f825eb8c343",
+      "bytes": 23908
+    },
+    {
+      "name": "Smaller,thinner,easier,better.xsb",
+      "sha256": "1c14fa208fce3eae15a970af1c07360e57e22ee28566f30bdc0d8f3212733e83",
+      "bytes": 3822
+    },
+    {
+      "name": "SokoChallenge.xsb",
+      "sha256": "d3e714ab37af19711222ed4912061ce8f4c492442675dbb0b2ab701cc02bf6ba",
+      "bytes": 2948
+    },
+    {
+      "name": "SokoCreation.xsb",
+      "sha256": "aaaf8069bad373a219bc069f89a93c5efbb551553bbb6869818f42b01ce60caf",
+      "bytes": 60320
+    },
+    {
+      "name": "SokoLasse.xsb",
+      "sha256": "ab07a1ea80c04900d5b20c1f076e1a7e97fb4957cf299353aebcdf8a9887ecfc",
+      "bytes": 80592
+    },
+    {
+      "name": "SokoMind.xsb",
+      "sha256": "0fbd9d014df171e5255200eb9ec59c8101765ef131b7b277efa0b55430f2f8b8",
+      "bytes": 35747
+    },
+    {
+      "name": "SokoSpace.xsb",
+      "sha256": "b197b336d0f12b16f6ca466f62c7bc708f2daf004de1d085ebfa9a8937d81cd4",
+      "bytes": 12638
+    },
+    {
+      "name": "SokoStation.xsb",
+      "sha256": "363bb65ad1360c9c531c9df40af908e986f7b8869622e5b869c083ad5275e9ea",
+      "bytes": 21144
+    },
+    {
+      "name": "SokobanExtreme.xsb",
+      "sha256": "7d19a390f3734151cf9af6ea4b3d7fd4d21db3f8a8c2295fd325ec2c99a47a8f",
+      "bytes": 16697
+    },
+    {
+      "name": "SokobanJunior1.xsb",
+      "sha256": "772e5dc02f2a40d3a728e8ad13c3ef317eb4cdda510198fdd61e3f303ce724fc",
+      "bytes": 15089
+    },
+    {
+      "name": "SokobanJunior2.xsb",
+      "sha256": "a645088b1b14f87b6d467c2e7f8eb1e9bd25d2171ed48719f9e94cf069aedfce",
+      "bytes": 26382
+    },
+    {
+      "name": "SokobanOnline.xsb",
+      "sha256": "e3b81ee29831641ca81223d40902a1fba1765b387b770a3ddcc78dd177528154",
+      "bytes": 2131
+    },
+    {
+      "name": "SokobanOriginalPuzzlesTributeL.xsb",
+      "sha256": "1fe263b81b0535ea861ec34837355e277fb10e1db85eeaf90bb88d7e0a60f627",
+      "bytes": 56128
+    },
+    {
+      "name": "Sokobet.xsb",
+      "sha256": "ce161dd6d1df46cbdb3b1208b424ee52bd01fab890f41c973ab134a9198616e3",
+      "bytes": 6732
+    },
+    {
+      "name": "Sokobig70.xsb",
+      "sha256": "5188ae02a370be6a309688079a8ed4476d34cd963d0874f9685e56aaa3bab2c1",
+      "bytes": 48544
+    },
+    {
+      "name": "Sokobig80.xsb",
+      "sha256": "7e4a40fc66f87bcbd90402e385852619ab0bfe03773ae544e4de568660ee55b5",
+      "bytes": 33781
+    },
+    {
+      "name": "SokobigRemodels.xsb",
+      "sha256": "b25048c738d60286dcee186f794bdf06d64e16c9443c7a052c915e696bbb09b0",
+      "bytes": 4928
+    },
+    {
+      "name": "Sokocrisis.xsb",
+      "sha256": "dc7169920dc79cd0cedf62b0e94a0f6c24dab99220426112c9ecce8b5d692958",
+      "bytes": 38752
+    },
+    {
+      "name": "Sokodeal.xsb",
+      "sha256": "21405d59ad93dbac8da1baea871e32b4fa058af5b36b764ef97446eaa273be21",
+      "bytes": 44195
+    },
+    {
+      "name": "Sokogen-990602Levels.xsb",
+      "sha256": "9ce0f8f4ab8c8d9fdf01d3670e19f38fff7483ee62a2a41d126cf2df2d969c48",
+      "bytes": 9970
+    },
+    {
+      "name": "Sokoking01.xsb",
+      "sha256": "0da8e393e2f2b7996bfafa17162f297e250f4c0c5c7356c9e6d4ffda7bd82cb5",
+      "bytes": 1940
+    },
+    {
+      "name": "Sokolasse2.xsb",
+      "sha256": "0502bf5cc4578f2b89aa54643250c6dc99730f7f3646e900b828b06ceb5572f5",
+      "bytes": 26030
+    },
+    {
+      "name": "Sokolate.xsb",
+      "sha256": "b6d260354026e99d07f2e18687bc4a80f5c855b02419759065c93235916c3f5e",
+      "bytes": 9388
+    },
+    {
+      "name": "Sokomania.xsb",
+      "sha256": "32de5c44359c41aa09f3243c9d2421cc39a4ef9a3febfbdc5b68ef9c83643768",
+      "bytes": 107519
+    },
+    {
+      "name": "Sokompact.xsb",
+      "sha256": "5c337965a2177422b68cdbb5446e6c0b8d366bba887a1cc03fd28b14102db137",
+      "bytes": 15841
+    },
+    {
+      "name": "Sokophobia.xsb",
+      "sha256": "2b6a0e1428481206f99f99b45d0e6ae377f5baa1c5f89c939160d52358c8194d",
+      "bytes": 20673
+    },
+    {
+      "name": "Soloban.xsb",
+      "sha256": "01fce5638b053d93a8084558188bad99766276f4431a8a582a3f16d9858c94df",
+      "bytes": 3462
+    },
+    {
+      "name": "Sonic.xsb",
+      "sha256": "b352dff093e8825425378a3dde2669da043f48c5fce160bfd828da369cc6fe3d",
+      "bytes": 24440
+    },
+    {
+      "name": "Sonic2.xsb",
+      "sha256": "1b92abd7d4a400569d7b04229993da063fc0455ce93a6e036f0da2c45ecfe732",
+      "bytes": 31271
+    },
+    {
+      "name": "Sonic3.xsb",
+      "sha256": "7b9089fd82772190f77dc46efeba8006fa1fd959c7ea77b971188cb44511e2bd",
+      "bytes": 34439
+    },
+    {
+      "name": "SoundextensionsandCircles.xsb",
+      "sha256": "5e77ecc593652d77ff7a06a09aab9de7465da352206f948a9616d69e2b8c1ac1",
+      "bytes": 29128
+    },
+    {
+      "name": "Spirals.xsb",
+      "sha256": "af5189a3891b16c998edc5dedfec8edfba23a61407bf4e53e3c44804120d9b31",
+      "bytes": 17316
+    },
+    {
+      "name": "Spiros01.xsb",
+      "sha256": "b3a444625d67c11efb910f74d029601822520ae01bf0387f55712d533d8a1f44",
+      "bytes": 37617
+    },
+    {
+      "name": "Spiros02.xsb",
+      "sha256": "e255d0d81f7b6d9097c93510eb4bed7e0f1aeb98ac64bb3b566c8dcbcd36bf3f",
+      "bytes": 217286
+    },
+    {
+      "name": "Spiros03.xsb",
+      "sha256": "1975952bae6c5f322c55ada87c80b386cb8609687122f54bb2fe26237976db4f",
+      "bytes": 127286
+    },
+    {
+      "name": "Spiros04.xsb",
+      "sha256": "39a3c0051309353a6c3b0b1ba164bd684e77d65c692b78e089e01554a32139f7",
+      "bytes": 178298
+    },
+    {
+      "name": "Spiros05.xsb",
+      "sha256": "bbcf5b9e14f9d58be06d10ea0bbebc6d0bf0309172bcee19c63bd3841d1651bb",
+      "bytes": 112524
+    },
+    {
+      "name": "Spiros06.xsb",
+      "sha256": "4db7b65cd2a0931f9ef0b3f8f258020f1cc210463cc5e34c92d14da62211dfea",
+      "bytes": 103885
+    },
+    {
+      "name": "Spiros07.xsb",
+      "sha256": "5d75a1a8caa3769406f0c1a361a71d5b8b6ca796c1802b3792d3e5c773b313d1",
+      "bytes": 73528
+    },
+    {
+      "name": "Spiros8.xsb",
+      "sha256": "131da1364b9df1a046184e330753731f8c55b8b104af41b280d65420df82fd6b",
+      "bytes": 40975
+    },
+    {
+      "name": "SquareDance.xsb",
+      "sha256": "1e27ba82775a719e468a3992124843186db85d820ceb0dcc39a9084806b45293",
+      "bytes": 8002
+    },
+    {
+      "name": "Squared.xsb",
+      "sha256": "63c848002f7caee0c943529a519091b5f7b436ad6088ec2caacb426e35c578c6",
+      "bytes": 3510
+    },
+    {
+      "name": "StariFijaker.xsb",
+      "sha256": "65358883b4f0c2f36d5e76a3221a031885101530a6af912d33556783a1f09c16",
+      "bytes": 968
+    },
+    {
+      "name": "StillMorecollection.xsb",
+      "sha256": "956177df3cf533ac1f349defb32116c94dd6353e86484498592e088d89fd68fd",
+      "bytes": 26199
+    },
+    {
+      "name": "Strategy.xsb",
+      "sha256": "0258ede0ab118182a7f78bd994a8b19b3f1f58d244d0c208225dab3b40555a13",
+      "bytes": 25555
+    },
+    {
+      "name": "SundayWarmup.xsb",
+      "sha256": "28033a3c315e66b114470467b7c6f5ecf08b4e558ee4bf71cf81120a0c17e246",
+      "bytes": 475
+    },
+    {
+      "name": "SvensCollection.xsb",
+      "sha256": "82323c1e518f9afedf90e4d6f48a889bda5be107dffa2b2dfef6647b03e9259d",
+      "bytes": 679599
+    },
+    {
+      "name": "SylvainGravejat.xsb",
+      "sha256": "da8d6a40f4e9ab510a807cc7ec38ef351ca161477303c4c400817fdecc1c01fb",
+      "bytes": 6848
+    },
+    {
+      "name": "Sylvie.xsb",
+      "sha256": "60cac7396d1284c3a4b7220cad187f4ed78b2df142abdf4907a9a5a1dd852025",
+      "bytes": 3805
+    },
+    {
+      "name": "Symmetrixx.xsb",
+      "sha256": "9830b70cf21f0550239fab1a0455ce56a35fd64cb0d619bf70d4c11a18183a92",
+      "bytes": 4565
+    },
+    {
+      "name": "TBox.xsb",
+      "sha256": "ec71c31246bf138cea425613f1f0a4a913f48c52250a28b136d84f569445e36a",
+      "bytes": 12440
+    },
+    {
+      "name": "TBox2.xsb",
+      "sha256": "5269cbd667f56a40362c28d16f45858cb927b774c153df9f0c449eec3e96a5c3",
+      "bytes": 14179
+    },
+    {
+      "name": "TBox3.xsb",
+      "sha256": "1945e95862cedfcbeb36b289083c759fcd0d633cc3d77b68079a693b4ee11438",
+      "bytes": 6065
+    },
+    {
+      "name": "TBox4.xsb",
+      "sha256": "40fff4cfe934a266b2c3b3910eebaebc0d61f17fe9425a525f285c08f2b2cbb5",
+      "bytes": 9493
+    },
+    {
+      "name": "TBox5.xsb",
+      "sha256": "7a63026e4dc16de3dee1a36f7181bc07de85b483d127bbcbe45494ca069dac49",
+      "bytes": 17997
+    },
+    {
+      "name": "Takakencollection.xsb",
+      "sha256": "164bf59309c863f026ba5580a3c39fc8fd0126b7ba569c55c44c56981417350b",
+      "bytes": 2369
+    },
+    {
+      "name": "TammyRock.xsb",
+      "sha256": "28365fbeb26a7bb55b13862480183516c1fbdd6a550b27a20e73d0db0e1356df",
+      "bytes": 41662
+    },
+    {
+      "name": "TertiusgradusadOlympo1.xsb",
+      "sha256": "6c491ec3478978d78f0e54d57fe17c131e12662d291495530c363b1fb7b9ec3f",
+      "bytes": 15779
+    },
+    {
+      "name": "TheAdventurer.xsb",
+      "sha256": "dd7d4cb3c87d85b72af2af35f1ae9c69ea74495e524ec4e7c74c72210c64b24a",
+      "bytes": 10321
+    },
+    {
+      "name": "TheBagatelle2collection.xsb",
+      "sha256": "c2ef53475c70fc6b37943cbc47e45f86c37156caf33039178a0ec44370dfdc7e",
+      "bytes": 9322
+    },
+    {
+      "name": "TheBagatellecollection.xsb",
+      "sha256": "ff18363560add032612eb6edf17b16dd3129a03767305a079b11b2dc45dce05c",
+      "bytes": 7578
+    },
+    {
+      "name": "TheCantrip2collection.xsb",
+      "sha256": "f4a95caa47e374266f4e7043dffcd794a0726691a1c838f0f8668b8b99e436cc",
+      "bytes": 4727
+    },
+    {
+      "name": "TheCantripcollection.xsb",
+      "sha256": "a49d572a3ba0a12249c16c4f36d2f927a5564a36f4a80ce4ff0fb7a7b39dbedf",
+      "bytes": 5636
+    },
+    {
+      "name": "TheDH1collection.xsb",
+      "sha256": "dbddec3f0058ba134e61c2ac66877ab39f11d05521735b775ac2fa5ab0792d0d",
+      "bytes": 4683
+    },
+    {
+      "name": "TheDH2collection.xsb",
+      "sha256": "ca451b3f15249add2614f6d3a73227643c70578c31da7132977d6362ba033f68",
+      "bytes": 6705
+    },
+    {
+      "name": "TheFirstOne.xsb",
+      "sha256": "068809eb814e9763544bdab45a0e5d761295fdcdae438960fd2b95d16691e5e0",
+      "bytes": 14550
+    },
+    {
+      "name": "TheHouse.xsb",
+      "sha256": "6c9c2e4118961e2e9e184e6976a8ba96b55a7412b7b766d8eeb03e24170a0204",
+      "bytes": 3969
+    },
+    {
+      "name": "TheMaelstromcollection.xsb",
+      "sha256": "9f1cacbc951c562598146208562d8fafd3e2074664ed4c26e44bcec0501eb701",
+      "bytes": 13000
+    },
+    {
+      "name": "TheSokEvocollection.xsb",
+      "sha256": "b1a36181c6b414ea6f5f9e5f271491dd8a506c49793cce1742495695e918431a",
+      "bytes": 16400
+    },
+    {
+      "name": "TheSokHardcollection.xsb",
+      "sha256": "cb944574797168e625116216e570e3222232972b5c72e264f2bb31c016818567",
+      "bytes": 41452
+    },
+    {
+      "name": "TheSolver'sunsolvable.xsb",
+      "sha256": "e63d33f872a5cc3792b468a2a636e7b48454ec480f2c3709172e466ebd64efa6",
+      "bytes": 4293
+    },
+    {
+      "name": "TheWarehouseI-VerticalMobility.xsb",
+      "sha256": "2a535a2c6252591e69d06796299181bcc06b039cd3175312099db51b429ac897",
+      "bytes": 7482
+    },
+    {
+      "name": "ThinkingRabbitArranged.xsb",
+      "sha256": "26565d3c8b4664273599ec1e34e1b4f2f19f67251b44de85cc0f2b59c3bcfa6c",
+      "bytes": 341333
+    },
+    {
+      "name": "TianLang.xsb",
+      "sha256": "858e21685eb77896c8494700aa914ef6af35e6a14941636d1a147cfaad598587",
+      "bytes": 2181
+    },
+    {
+      "name": "TitleScreens.xsb",
+      "sha256": "baa4ce0c5cfe08318408e0913f2c435c6c6cc33f7c4c25849f5ecdd532812e03",
+      "bytes": 10664
+    },
+    {
+      "name": "Trapdooooooooors.xsb",
+      "sha256": "92ea5225518873945888c68837d2f0ace972654eb55ef77380cf4e7f740d4979",
+      "bytes": 261
+    },
+    {
+      "name": "Twisty.xsb",
+      "sha256": "5b8c76c9b614405431d1f231baf2bcdc931ee416f10547eeb11c3b762daf7705",
+      "bytes": 1155
+    },
+    {
+      "name": "Unico.xsb",
+      "sha256": "1a1619a4a8ad1be9d4cf59023fee8027bfe215ffdc16fe9476fa543274bdc7f1",
+      "bytes": 43956
+    },
+    {
+      "name": "V2009.xsb",
+      "sha256": "6a1bffd578d07dc83e413d80ea95efc656d4c42f93d3904dda789f3eaec82d8e",
+      "bytes": 30067
+    },
+    {
+      "name": "V2010.xsb",
+      "sha256": "3347fd2944ce3841ee0a406db4672f7fb004bd9e4e3fb19a8a390ebd3ea9cb7f",
+      "bytes": 19085
+    },
+    {
+      "name": "V2014.xsb",
+      "sha256": "1e4a3d45dd35394b86a5957e854d9d268de1979aaff0bd3d7c1a6a9eeb0676e6",
+      "bytes": 11340
+    },
+    {
+      "name": "Various.xsb",
+      "sha256": "8bf3fc162a722a99be13eddb6a1528beec7c6b9124f814d08a20821d680b6e80",
+      "bytes": 2917
+    },
+    {
+      "name": "VladimirTockicCollection2Demo.xsb",
+      "sha256": "ab69da27194542332cbbd54b127e9f990985d785a85d068a255e2e1e9135830c",
+      "bytes": 440
+    },
+    {
+      "name": "VladimirTockiccollection.xsb",
+      "sha256": "861c6a35df3abd1f4d5d35b3f63cad73199de58fd63e51cfd5108f13522b3ca6",
+      "bytes": 9199
+    },
+    {
+      "name": "VolatileCatalysts.xsb",
+      "sha256": "3c607503842cc7e1674bcc45e83c57ff1299bf7f803ef7bdc1637b8875290f24",
+      "bytes": 7327
+    },
+    {
+      "name": "Warehouse.xsb",
+      "sha256": "7fbd3444908f1697ebd6a4bebd81591c39e9c9855e82ce8b9d4d2bcee950a8bc",
+      "bytes": 139531
+    },
+    {
+      "name": "YASGen.xsb",
+      "sha256": "de782156f69ca45fd077367a99100a77f0c864d27bb1a033924971c353b00112",
+      "bytes": 2953
+    },
+    {
+      "name": "YASGood.xsb",
+      "sha256": "1055f76857b2799b7fe50c8904f9c8b9299f9a40352658c37119c816487478cc",
+      "bytes": 16103
+    },
+    {
+      "name": "Yasgood2.xsb",
+      "sha256": "a57b41061e9568f3dc3530a7db0fb403a44231ccad9cd6b4e8abce702efd0b05",
+      "bytes": 35756
+    },
+    {
+      "name": "YorkShenCollection.xsb",
+      "sha256": "348b82922d9dff82ffc6b6fa65cb1975706c469bb0204eae546f801b1d5fb4f2",
+      "bytes": 321199
+    },
+    {
+      "name": "YoshioMurasesAutosAuto.xsb",
+      "sha256": "7f47dddeccc0ffe6edc63042fd35985d22bf341faeb7583de2afc749e65f5617",
+      "bytes": 5035
+    },
+    {
+      "name": "YoshioMurasesHand-MadesHand-Made.xsb",
+      "sha256": "07e83851dc1343ebe66b6727b8a814c38676e8afab0b8598e18fab3be9802136",
+      "bytes": 6083
+    },
+    {
+      "name": "Yut.xsb",
+      "sha256": "d29392dfad162f795b8753c9614f1bdeb00cf29e5407c39f79248852d7102f82",
+      "bytes": 5220
+    },
+    {
+      "name": "ZbigniewKornas.xsb",
+      "sha256": "812fff983763ef3bc6f75bf6fdc11be99aa81da0015099dc5990f5bbf6aaaf39",
+      "bytes": 13554
+    },
+    {
+      "name": "Zelja.xsb",
+      "sha256": "48ea3ba86694e541684d806ae42f7dc244298535d4d6de0d68cd0ea976fda787",
+      "bytes": 438
+    },
+    {
+      "name": "Zelja1.xsb",
+      "sha256": "47a114d4152771b5e573369a9668dd055fbb74c206cf4a52237f81d63bc00619",
+      "bytes": 6136
+    },
+    {
+      "name": "ZigZagPlus.xsb",
+      "sha256": "239d51c927fbd738c1077372951f5bce6fc6dc5c2730666401ff6cc54f09a05e",
+      "bytes": 17269
+    },
+    {
+      "name": "Zika.xsb",
+      "sha256": "255c5bc77ea550db4f3e6aabf559693343949a5068a5888a26bf441410c8a5a2",
+      "bytes": 6340
+    },
+    {
+      "name": "Zika1.xsb",
+      "sha256": "c3f05806bceee961829babca81887661e1ec11b6ed97d4bbd9eb4ba57496f0da",
+      "bytes": 8370
+    },
+    {
+      "name": "Zone26.xsb",
+      "sha256": "f1b4a4537aa82b97d0cc0190229a6a6713dd670e0bd1e65a468b956faf6651ba",
+      "bytes": 11294
+    },
+    {
+      "name": "dh5.xsb",
+      "sha256": "a4bf84bd40a6ca416385f076067e8df4ccee1f6abb5a93b471d445c2b1612dfd",
+      "bytes": 6130
+    },
+    {
+      "name": "funlevels.xsb",
+      "sha256": "3e519d75954a10a23043ac2f45046ac2e5c73902a10463fd5afb42ae46f03bcf",
+      "bytes": 24804
+    },
+    {
+      "name": "jw2005.xsb",
+      "sha256": "6f9d67918333fc3d710b909d713f9728c019ad82c5ab66861a849bb9d1cf8226",
+      "bytes": 821
+    },
+    {
+      "name": "ooxian.xsb",
+      "sha256": "59569c12be7adf6da64285281f338fdf95a870ecf3cfadc9c767d2304a851629",
+      "bytes": 15339
+    }
+  ]
+}

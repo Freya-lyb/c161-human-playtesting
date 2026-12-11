@@ -1,0 +1,8 @@
+{
+  "name": "c161-teacher-api-playtester",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "preflight": "node cli.mjs preflight", "start": "node cli.mjs start", "test": "node --test test.mjs" },
+  "dependencies": { "openai": "7.71.0", "playwright": "1.65.2" }
+}

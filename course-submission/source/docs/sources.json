@@ -1,0 +1,39 @@
+{
+  "assignment": "Bonus_Project.docx",
+  "retrieved_date": "2026-12-08",
+  "method": "GitHub connector fetch_file, base64; every file verified against upstream Git blob SHA-1; complete repository snapshots without .git history",
+  "sources": [
+    {
+      "game": "water-sort",
+      "repository": "mashukui/web-games",
+      "instructor_source_url": "https://github.com/mashukui/web-games",
+      "commit": "b718ed3c2b92aea243023a7cd07668481584027f",
+      "entry": "water-sort/",
+      "files": 71
+    },
+    {
+      "game": "gem-match",
+      "repository": "gamelabz/html5-game-match-3",
+      "instructor_source_url": "https://github.com/gamelabz/html5-game-match-3",
+      "commit": "54013e77223fa7a2f426a1c08253382899630f0d",
+      "entry": "",
+      "files": 13
+    },
+    {
+      "game": "2048",
+      "repository": "Hanazar-Games/2048-Original",
+      "instructor_source_url": "https://github.com/Hanazar-Games/2048-Original/tree/d5623620faa81a7f11dc92fa1dca235a64e96063",
+      "commit": "d5623620faa81a7f11dc92fa1dca235a64e96063",
+      "entry": "",
+      "files": 49
+    },
+    {
+      "game": "sokoban",
+      "repository": "607011/Retroban",
+      "instructor_source_url": "https://github.com/607011/Retroban",
+      "commit": "4769498c5a939304983255149391743d5e8b68db",
+      "entry": "",
+      "files": 956
+    }
+  ]
+}
